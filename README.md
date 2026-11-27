@@ -1,30 +1,19 @@
-# Ôn tập Hệ điều hành — UIT
+# Ôn cuối kỳ Hệ điều hành — UIT
 
-Mở [mục lục học](output/THU_TU_HOC_HDH.md) để chọn phần. Bài soạn ưu tiên **nhận diện định nghĩa → đúng thuật ngữ tiếng Anh** ở Chương 1–2, chia theo mục LMS người dùng gửi.
+## Chỗ bỏ tài liệu
 
-- [Chương 1 — 1.1–1.4 và 1.2 mở rộng](output/chuong-1/README.md).
-- [Chương 2 — 2.1–2.5](output/chuong-2/README.md).
-- [Chương 3 — mục lục hai phần](output/chuong-3/README.md).
-- [Chương 4 — mục lục ba phần và giới hạn slide](output/chuong-4/README.md).
-
-| Nơi lưu | Công dụng |
+| Tài liệu | Thư mục |
 |---|---|
-| [memory.md](memory.md) | Mốc hiện tại, bài tiếp và câu chờ |
-| [AGENTS.md](AGENTS.md) | Quy tắc đọc nguồn và lưu memory tiết kiệm token |
-| memory/chuong-*.md | Điểm nhầm/kết quả theo chủ đề, không bắt buộc theo phiên |
-| [memory/cau-sai.md](memory/cau-sai.md) | Chỉ mục câu cần ôn và lịch sử kiểm tra lại theo chương |
-| [memory/nguon-va-pham-vi.md](memory/nguon-va-pham-vi.md) | Mã tài liệu, phạm vi, lưu ý đã đối chiếu |
-| `Lý thuyết/` | PDF/PPTX gốc, giữ nguyên |
-| `Lý thuyết/pdf/` | Cache chữ theo slide/trang, chỉ mục và manifest |
-| [output/KE_HOACH_ON_HDH.md](output/KE_HOACH_ON_HDH.md) | Cách ôn từ khóa và khuôn đáp án ngắn |
-| `Giữa Kỳ/User/` | Ảnh ví dụ cách hỏi, chưa phải bộ đề đầy đủ |
-| `tools/` | Công cụ trích xuất lại có kiểm nguồn thay đổi |
-| `tmp/study_audit/` | Đối chiếu tạm, không lưu tiến độ |
+| Slide, giáo trình, đề cương và ảnh mục lục LMS | [Cuối Kỳ/Lý thuyết/](<Cuối Kỳ/Lý thuyết/>) |
+| Đề thi PDF, ảnh đề và đáp án đi kèm nếu có | [Cuối Kỳ/Đề thi/](<Cuối Kỳ/Đề thi/>) |
 
-Giữ tên `Lý thuyết/pdf/` theo yêu cầu để gom bản đọc; hiện dùng **Markdown theo slide/trang**, không phải PDF chuyển đổi. Nguồn Ch1 đã là PDF nên không tạo thêm PDF trùng. Hình/sơ đồ/bố cục công thức vẫn tra nguồn gốc khi cần. Không extraction lại mỗi lần học.
+Có thể giữ nguyên tên tệp và thư mục con theo năm. Sau khi bạn thêm tài liệu, mình sẽ lập chỉ mục theo nguồn và dùng mục LMS hoặc đề cương để xác định phạm vi. Khi luyện đề, mình sẽ dùng bộ bạn chọn.
 
-## Câu hỏi tự luận ngắn
+## Chỗ học và tra cứu
 
-Có thể yêu cầu câu tự soạn từ bài đã soạn của chương hoặc mục muốn ôn, không cần theo thứ tự hay tiến độ. Mặc định một lượt gồm ba ý; có thể yêu cầu số lượng khác. Mỗi ý trả lời bằng một từ tiếng Anh hoặc một số theo khuôn câu hỏi; nếu tên đầy đủ có nhiều từ thì cần học đủ tên.
-
-Sau khi trả lời, câu được chữa kèm giải thích ngắn, phân biệt hiểu khái niệm với đúng thuật ngữ và định dạng. Câu trả lời sai hoặc chưa nhớ được lưu trong [chỉ mục câu sai](memory/cau-sai.md) để có thể ôn lại; câu đúng khi đoán cũng được ghi nhận là chưa chắc. Các câu đang chờ và điểm cần chú ý nằm trong [memory.md](memory.md). Không tự báo phần trăm tiến độ trước bài mới.
+- [Mốc học và câu đang chờ](memory.md).
+- [Mục lục ôn cuối kỳ](output/THU_TU_HOC_HDH.md).
+- [Nguồn và phạm vi](memory/nguon-va-pham-vi.md).
+- [Chỉ mục câu sai](memory/cau-sai.md).
+- [Hồ sơ giữa kỳ](.GK-Backup/README.md), gồm Ch1–4, đề cũ, bản trích chữ, kết quả học và công cụ trích nguồn cũ.
+- [Quy tắc làm việc](AGENTS.md).
