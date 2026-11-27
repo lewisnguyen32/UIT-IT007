@@ -1,0 +1,220 @@
+[
+  {
+    "q": "1",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "9",
+    "topic": "9.6 · Cấu hình Windows"
+  },
+  {
+    "q": "2",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.2–5.3 · Hai nhóm giải pháp đồng bộ theo cách chờ"
+  },
+  {
+    "q": "3",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.1–8.3 · Bộ nhớ ảo, nạp theo yêu cầu và nghịch lý thay trang",
+    "note": "Chọn phát biểu sai."
+  },
+  {
+    "q": "4",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.4 · Quy tắc chọn khối của worst-fit"
+  },
+  {
+    "q": "5",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 · Đổi địa chỉ vật lý sang luận lý"
+  },
+  {
+    "q": "6",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.5 · Xác định chuỗi an toàn",
+    "note": "Dùng bảng chung của câu 6–7."
+  },
+  {
+    "q": "7",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.6 · Kiểm yêu cầu cấp phát",
+    "note": "Dùng bảng chung của câu 6–7."
+  },
+  {
+    "q": "8",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.7 · Giá trị và thao tác semaphore",
+    "note": "Chọn phát biểu sai."
+  },
+  {
+    "q": "9",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.2 · Chu trình trong đồ thị cấp phát",
+    "note": "Chọn phát biểu sai."
+  },
+  {
+    "q": "10",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.5 · Phân loại mô hình thứ tự bộ nhớ"
+  },
+  {
+    "q": "11",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 · Tính thời gian dò TLB từ EAT"
+  },
+  {
+    "q": "12",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.11 · Deadlock trong Dining Philosophers",
+    "note": "Đề in hai nhãn D; kiểm PDF gốc và ghi rõ nếu chuẩn hóa nhãn.",
+    "secondary": [
+      "6"
+    ]
+  },
+  {
+    "q": "13",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.3 · Quy tắc chọn trang thay thế của FIFO"
+  },
+  {
+    "q": "14",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.8 · Monitor và biến điều kiện",
+    "note": "Chọn phát biểu sai."
+  },
+  {
+    "q": "15",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 · Số mục trong bảng trang",
+    "note": "Đọc số mũ trong PDF gốc."
+  },
+  {
+    "q": "16",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "9",
+    "topic": "9.3 · Các loại module nhân Linux"
+  },
+  {
+    "q": "17",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.2 · Trình tự xử lý lỗi trang (PFSR)"
+  },
+  {
+    "q": "18",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.7 · Độ phức tạp phát hiện deadlock"
+  },
+  {
+    "q": "19",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.4 · Đặc điểm của phân vùng cố định",
+    "note": "Có hơn một phương án phù hợp với W09 slide 34; cần đối chiếu trước khi chọn để luyện."
+  },
+  {
+    "q": "20",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.2–5.3 · Tiêu chí của lời giải vùng tranh chấp"
+  },
+  {
+    "q": "1a",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "5",
+    "topic": "5.4 · Phân loại giải pháp Peterson",
+    "note": "Đúng/Sai."
+  },
+  {
+    "q": "1b",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "6",
+    "topic": "6.4 · Quan hệ giữa trạng thái không an toàn và deadlock",
+    "note": "Đúng/Sai."
+  },
+  {
+    "q": "1c",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "7.5 · Tính liên tục của cấp phát khi phân trang",
+    "note": "Đúng/Sai."
+  },
+  {
+    "q": "1d",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "8",
+    "topic": "8.5 · Tập làm việc và thrashing",
+    "note": "Đúng/Sai."
+  },
+  {
+    "q": "2a",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "5",
+    "topic": "5.A · Thuật ngữ về khả năng tiếp tục thực thi",
+    "note": "Trả lời ngắn, tối đa hai từ theo đề."
+  },
+  {
+    "q": "2b",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "8",
+    "topic": "8.5 · Thuật ngữ cho hiện tượng trang bị hoán chuyển liên tục",
+    "note": "Trả lời ngắn, tối đa hai từ theo đề."
+  },
+  {
+    "q": "3",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "7.4 · Mục đích của compaction",
+    "note": "Giải thích."
+  },
+  {
+    "q": "4",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "8",
+    "topic": "8.3 · Chọn victim theo OPT và đếm lỗi trang theo LRU",
+    "note": "Bài tính hai ý, kéo sang trang 5.",
+    "secondary": [],
+    "end": 5
+  }
+]

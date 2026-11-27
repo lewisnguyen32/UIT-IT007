@@ -1,0 +1,181 @@
+[
+  {
+    "q": "1",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "9",
+    "secondary": [
+      "3"
+    ],
+    "topic": "Linux: công cụ giao tiếp liên tiến trình (đối chiếu LMS 9.4)"
+  },
+  {
+    "q": "2",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "Banker: nhận diện chuỗi an toàn (6.5)",
+    "note": "Dùng bảng Allocation, Max và Available."
+  },
+  {
+    "q": "3",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Giá trị, thao tác và loại semaphore (5.7)"
+  },
+  {
+    "q": "4",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "Các điều kiện cần của deadlock (6.1)"
+  },
+  {
+    "q": "5",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Phân loại giải pháp đồng bộ theo hỗ trợ HĐH (5.2–5.4)"
+  },
+  {
+    "q": "6",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "Thay trang LRU: chọn trang hy sinh (8.3)",
+    "note": "Dữ kiện chung trước câu 6–7."
+  },
+  {
+    "q": "7",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "Thay trang OPT: đếm lỗi trang (8.3)",
+    "note": "Dữ kiện chung trước câu 6–7."
+  },
+  {
+    "q": "8",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Readers–Writers: vai trò semaphore và hàng đợi (5.10)",
+    "note": "Mã Reader và Writer nằm trong hình của PDF."
+  },
+  {
+    "q": "9",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "Quy tắc chọn khối trống của next-fit (7.4)"
+  },
+  {
+    "q": "10",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "Xét deadlock từ trạng thái giữ và yêu cầu tài nguyên (6.2, 6.7)"
+  },
+  {
+    "q": "11",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "Cấp phát frame tĩnh và động (8.4)"
+  },
+  {
+    "q": "12",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Yêu cầu của bounded buffer (5.9)"
+  },
+  {
+    "q": "13",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "Số bit địa chỉ vật lý trong phân trang (7.5)",
+    "note": "Dữ kiện chung trước câu 13–14."
+  },
+  {
+    "q": "14",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "Kích thước bảng trang (7.5)",
+    "note": "Dữ kiện chung trước câu 13–14."
+  },
+  {
+    "q": "15",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Khái niệm memory barrier (5.5)"
+  },
+  {
+    "q": "1a",
+    "p": 3,
+    "kind": "TL",
+    "chapter": "8",
+    "topic": "Thrashing và locality (8.5)",
+    "note": "Đúng/Sai, đề in ở phần Tự luận."
+  },
+  {
+    "q": "1b",
+    "p": 3,
+    "kind": "TL",
+    "chapter": "6",
+    "topic": "Phân biệt ngăn và tránh deadlock (6.3–6.4)",
+    "note": "Đúng/Sai, đề in ở phần Tự luận."
+  },
+  {
+    "q": "1c",
+    "p": 3,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "Kết khối và phân mảnh (7.4)",
+    "note": "Đúng/Sai, đề in ở phần Tự luận."
+  },
+  {
+    "q": "1d",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "5",
+    "topic": "Giải pháp đồng bộ dựa trên ngắt (5.4)",
+    "note": "Đúng/Sai, đề in ở phần Tự luận. Hướng dẫn ở trang 3."
+  },
+  {
+    "q": "2a",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "8",
+    "topic": "Thuật ngữ về bộ nhớ ảo (8.1)",
+    "note": "Trả lời ngắn bằng tiếng Anh, tối đa hai từ theo đề."
+  },
+  {
+    "q": "2b",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "6",
+    "topic": "Loại đồ thị dùng để phát hiện deadlock (6.7)",
+    "note": "Trả lời ngắn bằng tiếng Anh, tối đa hai từ theo đề."
+  },
+  {
+    "q": "3 (lần 1)",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "So sánh dynamic linking với dynamic loading (7.3)",
+    "note": "Đề in hai câu cùng số 3; đây là câu thứ nhất."
+  },
+  {
+    "q": "3 (lần 2)",
+    "p": 4,
+    "end": 5,
+    "kind": "TL",
+    "chapter": "5",
+    "topic": "Dùng semaphore để ép thứ tự thực thi hai tiểu trình (5.7.3–5.7.4)",
+    "note": "Đề in hai câu cùng số 3; đây là câu thứ hai, mã và yêu cầu tiếp sang trang 5."
+  }
+]

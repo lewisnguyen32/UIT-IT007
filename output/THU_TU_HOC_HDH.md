@@ -1,5 +1,15 @@
 # Mục lục ôn cuối kỳ Hệ điều hành
 
-Chờ đề cương hoặc mục LMS và tài liệu trong [Cuối Kỳ/Lý thuyết/](<../Cuối Kỳ/Lý thuyết/>). Khi có nguồn, mỗi mục sẽ dẫn tới bài ôn và mã tài liệu kèm trang PDF hoặc slide tính từ 1.
+Phạm vi thi **Ch5–9**. Mở README từng chương để chọn đúng mục LMS và tra nguồn theo slide. Bài soạn dùng bảng thuật ngữ tiếng Anh, định nghĩa tiếng Việt và dấu hiệu nhận biết.
 
-[Mục lục Ch1–4](../.GK-Backup/output/THU_TU_HOC_HDH.md) dùng để tra kiến thức nền. Điểm dừng và câu đang chờ nằm trong [memory.md](../memory.md).
+| Chương | Bài ôn | Nguồn |
+|---|---|---|
+| 5 | [Đồng bộ tiến trình](chuong-5/README.md), 12 mục LMS | W06, W07 |
+| 6 | [Deadlock](chuong-6/README.md), 8 mục LMS | W08 |
+| 7 | [Quản lý bộ nhớ](chuong-7/README.md), 6 mục LMS | W09 |
+| 8 | [Bộ nhớ ảo](chuong-8/README.md), 5 mục LMS | W10 |
+| 9 | [Hệ điều hành Linux và Windows](chuong-9/README.md), 6 tệp trống | Ảnh LMS, chờ PPTX |
+
+[Nguồn và phạm vi](../memory/nguon-va-pham-vi.md) ghi tên tệp gốc và vị trí bản trích. [Chỉ mục bài tập và đề](<../Cuối Kỳ/Đề thi/README.md>) dẫn đến các slide bài tập và PDF. [Mốc ôn](../memory.md) ghi điểm dừng và câu đang chờ. [Mục lục Ch1–4](../.GK-Backup/output/THU_TU_HOC_HDH.md) dùng để tra kiến thức nền.
+
+[Tra câu đề thật theo chương](<../Cuối Kỳ/Đề thi/theo-chuong/README.md>) để chọn câu trắc nghiệm hoặc tự luận ngắn theo mã đề, trang và số câu.

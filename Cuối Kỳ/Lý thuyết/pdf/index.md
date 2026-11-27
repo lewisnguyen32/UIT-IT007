@@ -1,0 +1,346 @@
+# Chỉ mục slide lý thuyết HDH
+
+Bản chữ trích từ PPTX; khi có hình, sơ đồ hoặc dữ liệu thiếu hãy xem slide gốc. Số slide theo thứ tự trong tệp.
+
+## [W06](W06.md) — 67 slide
+
+- 1: HỆ ĐIỀU HÀNH
+- 2: Trình bày được khái niệm race condition và mô tả được vấn đề vùng tranh chấp
+- 3: Race condition
+- 4: RACE CONDITION
+- 5: 5.1.1. Bài toán Producer vs. Consumer [media/hình]
+- 6: 5.1.1. Bài toán Producer vs. Consumer [media/hình]
+- 7: 5.1.1. Bài toán Producer vs. Consumer [media/hình]
+- 8: buffer[8] [ít hoặc không có chữ nội dung; xem slide gốc]
+- 9: 5.1.1. Bài toán Producer vs. Consumer
+- 10: 5.1.1. Bài toán Producer vs. Consumer [media/hình]
+- 11: 5.1.1. Bài toán Producer vs. Consumer
+- 12: RACE CONDITION
+- 13: 5.1.2. Bài toán cấp phát PID [media/hình]
+- 14: 5.1.3. Race condition [ít hoặc không có chữ nội dung; xem slide gốc]
+- 15: 5.1.3. Race condition [media/hình]
+- 16: 5.1.3. Race condition [media/hình]
+- 17: VẤN ĐỀ VÙNG TRANH CHẤP
+- 18: 5.2 Vấn đề vùng tranh chấp
+- 19: 5.2 Vấn đề vùng tranh chấp
+- 20: 5.3.1. Yêu cầu dành cho lời giải
+- 21: 5.3.1. Yêu cầu dành cho lời giải
+- 22: 5.3.1. Yêu cầu dành cho lời giải [media/hình]
+- 23: 5.3.1. Yêu cầu dành cho lời giải [media/hình]
+- 24: 5.3.1. Yêu cầu dành cho lời giải [media/hình]
+- 25: 5.3.1. Yêu cầu dành cho lời giải [media/hình]
+- 26: 5.3.2. Phân loại giải pháp
+- 27: 5.3.2. Phân loại giải pháp
+- 28: 5.3.2. Phân loại giải pháp
+- 29: 5.3.3. Giải pháp cấm ngắt
+- 30: 5.3.3. Cấm ngắt
+- 31: 5.4.1. Giải pháp phần mềm 1
+- 32: 5.4.1. Giải pháp phần mềm 1
+- 33: 5.4.1. Giải pháp phần mềm 1
+- 34: 5.4.1. Giải pháp phần mềm 1
+- 35: 5.4.1. Giải pháp phần mềm 1
+- 36: 5.4.1. Giải pháp phần mềm 1
+- 37: 5.4.2. Giải pháp phần mềm 2
+- 38: 5.4.2. Giải pháp phần mềm 2
+- 39: 5.4.2. Giải pháp phần mềm 2
+- 40: 5.4.2. Giải pháp phần mềm 2
+- 41: 5.4.3. Giải pháp Peterson
+- 42: 5.4.3. Giải pháp Peterson
+- 43: 5.4.3. Giải pháp Peterson
+- 44: 5.4.3. Giải pháp Peterson
+- 45: 5.4.3. Giải pháp Peterson
+- 46: 5.4.3. Giải pháp Peterson
+- 47: 5.4.4. Giải pháp Peterson và kiến trúc hiện đại
+- 48: 5.4.4. Giải pháp Peterson và kiến trúc hiện đại
+- 49: 5.4.4. Giải pháp Peterson và kiến trúc hiện đại
+- 50: 5.4.4. Giải pháp Peterson và kiến trúc hiện đại
+- 51: 5.4.4. Giải pháp Peterson và kiến trúc hiện đại [media/hình]
+- 52: 5.5.1. Memory Barrier
+- 53: 5.5.1. Memory Barrier
+- 54: 5.5.1. Memory Barrier
+- 55: 5.5.1. Memory Barrier
+- 56: 5.5.2. Lệnh phần cứng: test_and_set
+- 57: 5.6.1. Định nghĩa mutex locks
+- 58: 5.6.1. Định nghĩa mutex locks [media/hình]
+- 59: 5.6.1. Định nghĩa mutex locks [media/hình]
+- 60: 5.6.1. Định nghĩa mutex locks [media/hình]
+- 61: 5.6.2. Mutex locks không busy waiting
+- 62: 5.6.2. Mutex locks không busy waiting
+- 63: 5.6.2. Mutex locks không busy waiting
+- 64: 5.6.3. Cách sử dụng mutex locks
+- 65: 5.6.3. Cách sử dụng mutex locks [media/hình]
+- 66: Tóm tắt lại nội dung buổi học
+- 67: THẢO LUẬN [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+
+## [W07](W07.md) — 72 slide
+
+- 1: HỆ ĐIỀU HÀNH
+- 2: Diễn tả được cơ chế hoạt động của semaphore và monitor trong việc giải quyết bài toán vùng tranh chấp
+- 3: Semaphore
+- 4: 5.7.1. Định nghĩa semaphore
+- 5: 5.7.1. Định nghĩa semaphore [bảng]
+- 6: 5.7.1. Định nghĩa semaphore [bảng]
+- 7: 5.7.1. Định nghĩa semaphore [bảng]
+- 8: 5.7.1. Định nghĩa semaphore
+- 9: 5.7.1. Định nghĩa semaphore
+- 10: 5.7.1. Định nghĩa semaphore
+- 11: 5.7.1. Định nghĩa semaphore
+- 12: 5.7.1. Định nghĩa semaphore
+- 13: 5.7.1. Định nghĩa semaphore
+- 14: 5.7.1. Định nghĩa semaphore
+- 15: 5.7.1. Định nghĩa semaphore [bảng]
+- 16: 5.7.2. Phân loại semaphore
+- 17: 5.7.2. Phân loại semaphore
+- 18: 5.7.3. Hiện thực semaphore
+- 19: 5.7.3. Hiện thực semaphore [bảng, ô gộp; xem bảng gốc]
+- 20: 5.7.3. Hiện thực semaphore
+- 21: 5.7.3. Hiện thực semaphore [bảng]
+- 22: 5.7.3. Hiện thực semaphore [bảng]
+- 23: 5.7.4. Ứng dụng semaphore
+- 24: 5.7.4. Ứng dụng semaphore [media/hình]
+- 25: 5.7.4. Ứng dụng semaphore [bảng]
+- 26: 5.7.4. Ứng dụng semaphore
+- 27: 5.7.5. Một số nhận xét về semaphore
+- 28: 5.7.5. Một số nhận xét về semaphore [bảng]
+- 29: 5.7.5. Một số nhận xét về semaphore
+- 30: 5.7.6. Các vấn đề khi sử dụng semaphore
+- 31: 5.7.6. Các vấn đề khi sử dụng semaphore
+- 32: 5.7.6. Các vấn đề khi sử dụng semaphore
+- 33: 5.8.1. Định nghĩa monitor
+- 34: 5.8.1. Định nghĩa monitor
+- 35: 5.8.1. Định nghĩa monitor [media/hình]
+- 36: 5.8.1. Định nghĩa monitor [media/hình]
+- 37: 5.8.2. Condition variable
+- 38: 5.8.2. Condition variable
+- 39: 5.8.2. Condition variable [media/hình]
+- 40: 5.8.2. Condition variable
+- 41: LIVENESS
+- 42: 5.9 Liveness
+- 43: 5.9 Liveness
+- 44: 5.10.1. Phát biểu bài toán bounded-buffer
+- 45: 5.10.1. Phát biểu bài toán bounded-buffer
+- 46: 5.10.1. Phát biểu bài toán bounded-buffer
+- 47: 5.10.2. Giải pháp cho bài toán bounded-buffer
+- 48: 5.10.2. Giải pháp cho bài toán bounded-buffer
+- 49: 5.10.2. Giải pháp cho bài toán bounded-buffer
+- 50: 5.10.2. Giải pháp cho bài toán bounded-buffer
+- 51: 5.10.3. Các lỗi thường gặp
+- 52: 5.10.3. Các lỗi thường gặp
+- 53: 5.10.3. Các lỗi thường gặp
+- 54: 5.11.1. Phát biểu bài toán Readers-Writers
+- 55: 5.11.1. Phát biểu bài toán Readers-Writers [media/hình]
+- 56: 5.11.1. Phát biểu bài toán Readers-Writers [media/hình]
+- 57: 5.11.1. Phát biểu bài toán Readers-Writers
+- 58: 5.11.2. Giải pháp cho bài toán Readers-Writers
+- 59: 5.11.2. Giải pháp cho bài toán Readers-Writers
+- 60: 5.11.2. Giải pháp cho bài toán Readers-Writers
+- 61: 5.12.1. Phát biểu bài toán Dining-Philosopher
+- 62: 5.12.1. Phát biểu bài toán Dining-Philosopher [media/hình]
+- 63: 5.12.1. Phát biểu bài toán Dining-Philosopher [media/hình]
+- 64: 5.12.2. Giải pháp cho bài toán Dining-Philosopher
+- 65: 5.12.2. Giải pháp cho bài toán Dining-Philosopher [media/hình]
+- 66: 5.12.2. Giải pháp cho bài toán Dining-Philosopher [media/hình]
+- 67: 5.12.2. Giải pháp cho bài toán Dining-Philosopher
+- 68: 5.12.2. Giải pháp cho bài toán Dining-Philosopher [media/hình]
+- 69: 5.12.2. Giải pháp cho bài toán Dining-Philosopher [media/hình]
+- 70: 5.12.2. Giải pháp cho bài toán Dining-Philosopher [media/hình]
+- 71: Tóm tắt lại nội dung buổi học
+- 72: THẢO LUẬN [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+
+## [W08](W08.md) — 67 slide
+
+- 1: HỆ ĐIỀU HÀNH
+- 2: Hiểu được vấn đề bài toán deadlock và các tính chất của deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 3: Vấn đề deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 4: 6.1.1. Vấn đề Deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 5: 6.1.1. Vấn đề deadlock [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 6: 6.1.1. Vấn đề deadlock
+- 7: 6.1.1. Vấn đề deadlock [media/hình]
+- 8: 6.1.2. Định nghĩa [ít hoặc không có chữ nội dung; xem slide gốc]
+- 9: 6.1.2. Định nghĩa
+- 10: 6.1.3. Điều kiện cần để xảy ra deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 11: 6.1.3. Điều kiện cần để xảy ra deadlock
+- 12: 6.1.3. Điều kiện cần để xảy ra deadlock [media/hình]
+- 13: MÔ HÌNH HÓA HỆ THỐNG [ít hoặc không có chữ nội dung; xem slide gốc]
+- 14: 6.2. Mô hình hóa hệ thống
+- 15: 6.2.1. Đồ thị cấp phát tài nguyên RAG [ít hoặc không có chữ nội dung; xem slide gốc]
+- 16: 6.2.1. Đồ thị cấp phát tài nguyên - RAG
+- 17: 6.2.1. Đồ thị cấp phát tài nguyên - RAG [media/hình]
+- 18: 6.2.2. Các ví dụ [ít hoặc không có chữ nội dung; xem slide gốc]
+- 19: 6.2.2. Các ví dụ [media/hình]
+- 20: 6.2.2. Các ví dụ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 21: 6.2.2. Các ví dụ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 22: 6.2.3. RAG và deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 23: 6.2.3. RAG và deadlock
+- 24: Bài tập 1
+- 25: CÁC PHƯƠNG PHÁP GIẢI QUYẾT DEADLOCK [ít hoặc không có chữ nội dung; xem slide gốc]
+- 26: 6.3. Các phương pháp giải quyết deadlock
+- 27: 6.3.1. Ngăn deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 28: 6.3.1. Ngăn deadlock
+- 29: 6.3.1. Ngăn deadlock
+- 30: 6.3.1. Ngăn deadlock
+- 31: 6.3.1. Ngăn deadlock
+- 32: 6.3.2. Tránh deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 33: 6.3.2. Tránh deadlock
+- 34: 6.3.2.1. Trạng thái safe và unsafe
+- 35: 6.3.2.1. Trạng thái safe và unsafe [bảng]
+- 36: 6.3.2.1. Trạng thái safe và unsafe [bảng]
+- 37: 6.3.2.2. Trạng thái safe/unsafe và deadlock [media/hình]
+- 38: 6.3.2.3. Các giải thuật tránh deadlock
+- 39: 6.3.2.3. Các giải thuật tránh deadlock [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 40: 6.3.2.3. Các giải thuật tránh deadlock
+- 41: Cấu trúc dữ liệu cho giải thuật Banker
+- 42: Giải thuật an toàn
+- 43: Giải thuật an toàn - Ví dụ [bảng, ô gộp; xem bảng gốc]
+- 44: Giải thuật an toàn - Ví dụ [bảng, ô gộp; xem bảng gốc]
+- 45: Giải thuật yêu cầu tài nguyên cho tiến trình Pi
+- 46: Giải thuật yêu cầu tài nguyên cho tiến trình Pi
+- 47: Ví dụ: P1 yêu cầu (1, 0, 2) [bảng, ô gộp; xem bảng gốc]
+- 48: Ví dụ: P1 yêu cầu (1, 0, 2) [media/hình]
+- 49: Ví dụ: P4 yêu cầu (3, 3, 0) [bảng, ô gộp; xem bảng gốc]
+- 50: 6.3.3. Phát hiện deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 51: 6.3.3. Phát hiện deadlock
+- 52: 6.3.3. Phát hiện deadlock
+- 53: 6.3.3. Phát hiện deadlock [media/hình]
+- 54: 6.3.3. Phát hiện deadlock
+- 55: 6.3.3.1. Giải thuật phát hiện deadlock
+- 56: 6.3.3.1. Giải thuật phát hiện deadlock [ít hoặc không có chữ nội dung; xem slide gốc]
+- 57: 6.3.3.1. Giải thuật phát hiện deadlock - Ví dụ [bảng, ô gộp; xem bảng gốc]
+- 58: 6.3.3.1. Giải thuật phát hiện deadlock - Ví dụ [bảng, ô gộp; xem bảng gốc]
+- 59: 6.3.3.2. Phục hồi deadlock
+- 60: 6.3.3.2. Phục hồi deadlock
+- 61: 6.3.3.2. Phục hồi deadlock
+- 62: Lấy tại tài nguyên
+- 63: Tóm tắt lại nội dung buổi học
+- 64: Bài tập 2 [media/hình]
+- 65: Bài tập 3 [media/hình]
+- 66: Bài tập 4 [media/hình]
+- 67: THẢO LUẬN [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+
+## [W09](W09.md) — 72 slide
+
+- 1: HỆ ĐIỀU HÀNH
+- 2: Các nội dung đã học [media/hình]
+- 3: Hiểu được các khái niệm cơ sở về bộ nhớ
+- 4: Khái niệm cơ sở
+- 5: KHÁI NIỆM CƠ SỞ [ít hoặc không có chữ nội dung; xem slide gốc]
+- 6: 7.1. Khái niệm cơ sở [media/hình]
+- 7: 7.1. Khái niệm cơ sở [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 8: 7.1. Khái niệm cơ sở [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 9: 7.1. Khái niệm cơ sở
+- 10: 7.1. Khái niệm cơ sở [media/hình]
+- 11: CÁC KIỂU ĐỊA CHỈ NHỚ [ít hoặc không có chữ nội dung; xem slide gốc]
+- 12: 7.2. Các kiểu địa chỉ nhớ
+- 13: 7.2. Các kiểu địa chỉ nhớ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 14: 7.2. Các kiểu địa chỉ nhớ [media/hình]
+- 15: Cơ chế thực hiện linking [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 16: Nạp chương trình vào bộ nhớ
+- 17: 7.3.1. Chuyển đổi địa chỉ [ít hoặc không có chữ nội dung; xem slide gốc]
+- 18: 7.3.1. Chuyển đổi địa chỉ
+- 19: 7.3.1. Chuyển đổi địa chỉ
+- 20: 7.3.1. Chuyển đổi địa chỉ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 21: 7.3.1. Chuyển đổi địa chỉ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 22: 7.3.1. Chuyển đổi địa chỉ [media/hình]
+- 23: 7.3.2. Dynamic linking [ít hoặc không có chữ nội dung; xem slide gốc]
+- 24: 7.3.2. Dynamic linking
+- 25: 7.3.2. Dynamic linking
+- 26: 7.3.3. Dynamic Loading [ít hoặc không có chữ nội dung; xem slide gốc]
+- 27: 7.3.3. Dynamic loading
+- 28: MÔ HÌNH QUẢN LÝ BỘ NHỚ [ít hoặc không có chữ nội dung; xem slide gốc]
+- 29: 7.4. Mô hình quản lý bộ nhớ
+- 30: 7.4. Mô hình quản lý bộ nhớ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 31: 7.4. Mô hình quản lý bộ nhớ
+- 32: 7.4. Mô hình quản lý bộ nhớ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 33: 7.4.1. Fixed partitioning [ít hoặc không có chữ nội dung; xem slide gốc]
+- 34: 7.4.1. Fixed partitioning [media/hình]
+- 35: 7.4.1. Fixed partitioning - Chiến lược placement [media/hình]
+- 36: 7.4.1. Fixed partitioning - Chiến lược placement [media/hình]
+- 37: 7.4.2. Dynamic partitioning [ít hoặc không có chữ nội dung; xem slide gốc]
+- 38: 7.4.2. Dynamic partitioning [media/hình]
+- 39: 7.4.2. Dynamic partitioning - Chiến lược placement [media/hình]
+- 40: CƠ CHẾ PHÂN TRANG [ít hoặc không có chữ nội dung; xem slide gốc]
+- 41: 7.5. Cơ chế phân trang
+- 42: 7.5. Cơ chế phân trang [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 43: 7.5.1. Chuyển đổi địa chỉ trong paging [ít hoặc không có chữ nội dung; xem slide gốc]
+- 44: 7.5.1. Chuyển đổi địa chỉ trong paging
+- 45: 7.5.1. Chuyển đổi địa chỉ trong paging [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 46: 7.5.1. Chuyển đổi địa chỉ trong paging [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 47: 7.5. Cơ chế phân trang [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 48: 7.5.2. Cài đặt bảng trang [ít hoặc không có chữ nội dung; xem slide gốc]
+- 49: 7.5.2. Cài đặt bảng trang (paging hardware)
+- 50: 7.5.2. Cài đặt bảng trang [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 51: 7.5.2. Cài đặt bảng trang [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 52: 7.5.3. Effective Access Time (EAT) [ít hoặc không có chữ nội dung; xem slide gốc]
+- 53: 7.5.3. Effective access time (EAT)
+- 54: 7.5.3. Effective access time (EAT)
+- 55: 7.5.4. Tổ chức bảng trang [ít hoặc không có chữ nội dung; xem slide gốc]
+- 56: 7.5.4. Tổ chức bảng trang [media/hình]
+- 57: 7.5.4. Tổ chức bảng trang [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 58: 7.5.4. Tổ chức bảng trang [media/hình]
+- 59: 7.5.5. Bảo vệ bộ nhớ [ít hoặc không có chữ nội dung; xem slide gốc]
+- 60: 7.5.5. Bảo vệ bộ nhớ
+- 61: Bảo vệ bằng valid / invalid bit [media/hình]
+- 62: 7.5.5. Bảo vệ bộ nhớ - Chia sẻ các trang nhớ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 63: Cơ chế hoán vị (swapping) [ít hoặc không có chữ nội dung; xem slide gốc]
+- 64: 7.6. Cơ chế hoán vị (swapping)
+- 65: 7.6. Cơ chế hoán vị (swapping) [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 66: Tóm tắt lại nội dung buổi học
+- 67: Bài tập 1
+- 68: Bài tập 2
+- 69: Bài tập 3
+- 70: Bài tập 4
+- 71: Bài tập 5
+- 72: THẢO LUẬN [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+
+## [W10](W10.md) — 50 slide
+
+- 1: HỆ ĐIỀU HÀNH
+- 2: Các nội dung đã học
+- 3: Hiểu được các khái niệm tổng quan về bộ nhớ ảo
+- 4: Tổng quan về bộ nhớ ảo
+- 5: Tổng quan về bộ nhớ ảo [ít hoặc không có chữ nội dung; xem slide gốc]
+- 6: Nhắc lại về dynamic loading
+- 7: 8.1 Tổng quan về bộ nhớ ảo
+- 8: 8.1 Tổng quan về bộ nhớ ảo
+- 9: Cài đặt bộ nhớ ảo [ít hoặc không có chữ nội dung; xem slide gốc]
+- 10: 8.2.1 Cài đặt bộ nhớ ảo
+- 11: 8.2.1 Cài đặt bộ nhớ ảo [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 12: Cài đặt bộ nhớ ảo [ít hoặc không có chữ nội dung; xem slide gốc]
+- 13: 8.2.2 Phân trang theo yêu cầu
+- 14: 8.2.2 Phân trang theo yêu cầu [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 15: 8.2.2 Phân trang theo yêu cầu [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 16: Cài đặt bộ nhớ ảo [ít hoặc không có chữ nội dung; xem slide gốc]
+- 17: 8.2.3 Thay thế trang nhớ [media/hình]
+- 18: 8.2.3 Thay thế trang nhớ [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]
+- 19: 8.2.3 Thay thế trang nhớ
+- 20: 8.2.3 Thay thế trang nhớ
+- 21: Các giải thuật thay trang [ít hoặc không có chữ nội dung; xem slide gốc]
+- 22: 8.3.1 Các giải thuật thay trang
+- 23: Các giải thuật thay trang [ít hoặc không có chữ nội dung; xem slide gốc]
+- 24: 8.3.2 Giải thuật thay trang FIFO
+- 25: 8.3.2 Giải thuật thay trang FIFO [bảng]
+- 26: Các giải thuật thay trang [ít hoặc không có chữ nội dung; xem slide gốc]
+- 27: 8.3.3 Nghịch lý Belady [bảng]
+- 28: 8.3.3 Nghịch lý Belady [media/hình]
+- 29: Các giải thuật thay trang [ít hoặc không có chữ nội dung; xem slide gốc]
+- 30: 8.3.4 Giải thuật thay trang OPT [bảng, media/hình]
+- 31: Các giải thuật thay trang [ít hoặc không có chữ nội dung; xem slide gốc]
+- 32: 8.3.5 Giải thuật thay trang LRU [bảng]
+- 33: 8.3.5 Giải thuật thay trang LRU [media/hình]
+- 34: Vấn đề cấp phát Frames [ít hoặc không có chữ nội dung; xem slide gốc]
+- 35: 8.4.1 Số lượng frame cấp cho tiến trình
+- 36: Vấn đề cấp phát Frames [ít hoặc không có chữ nội dung; xem slide gốc]
+- 37: 8.4.2 Chiến lược cấp phát tĩnh [media/hình]
+- 38: Vấn đề Thrashing [ít hoặc không có chữ nội dung; xem slide gốc]
+- 39: 8.5.1 Trì trệ trên toàn bộ hệ thống [media/hình]
+- 40: Vấn đề Thrashing [ít hoặc không có chữ nội dung; xem slide gốc]
+- 41: 8.5.2 Mô hình cục bộ
+- 42: Vấn đề Thrashing [ít hoặc không có chữ nội dung; xem slide gốc]
+- 43: 8.5.3 Giải pháp tập làm việc
+- 44: 8.5.3 Giải pháp tập làm việc [media/hình]
+- 45: 8.5.3 Giải pháp tập làm việc [media/hình]
+- 46: 8.5.3 Giải pháp tập làm việc
+- 47: 8.5.3 Giải pháp tập làm việc
+- 48: Tóm tắt lại nội dung buổi học
+- 49: Bài tập
+- 50: THẢO LUẬN [media/hình, ít hoặc không có chữ nội dung; xem slide gốc]

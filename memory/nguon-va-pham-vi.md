@@ -1,5 +1,23 @@
 # Nguồn và phạm vi ôn cuối kỳ
 
-- **Lý thuyết, đề cương, mục LMS:** chờ tệp trong [Cuối Kỳ/Lý thuyết/](<../Cuối Kỳ/Lý thuyết/>). Khi có nguồn, ghi mã, tên tệp, trang PDF hoặc slide và mục LMS tương ứng.
-- **Đề thi:** chờ tệp trong [Cuối Kỳ/Đề thi/](<../Cuối Kỳ/Đề thi/>). Khi có đề được chọn, ghi năm, mã đề và trang/câu đã đối chiếu.
-- **Phạm vi:** chưa xác nhận danh sách mục thi, phần Ch1–4 có được lấy lại hay cấu trúc câu hỏi. W01 slide 5 là mục lục toàn môn. [Chỉ mục nguồn giữa kỳ](../.GK-Backup/memory/nguon-va-pham-vi.md).
+**Phạm vi cuối kỳ: Chương 5 đến Chương 9**, theo xác nhận của người dùng ngày 27/11/2026. [Mục lục ôn](../output/THU_TU_HOC_HDH.md) dùng số mục trong 7 ảnh LMS ở [memory/anh-cau-truc](anh-cau-truc/). Ch9 hiện có ảnh mục lục và chờ PPTX.
+
+## Lý thuyết
+
+| Mã | Tệp gốc trong `Cuối Kỳ/Lý thuyết/` | Chương | Bản chữ |
+|---|---|---|---|
+| W06 | [#Week06-Chapter5-1 2024.pptx](<../Cuối Kỳ/Lý thuyết/%23Week06-Chapter5-1 2024.pptx>) | Ch5 phần đầu | [67 slide](<../Cuối Kỳ/Lý thuyết/pdf/W06.md>) |
+| W07 | [#Week07-Chapter5-2 2024.pptx](<../Cuối Kỳ/Lý thuyết/%23Week07-Chapter5-2 2024.pptx>) | Ch5 phần tiếp | [72 slide](<../Cuối Kỳ/Lý thuyết/pdf/W07.md>) |
+| W08 | [#Week08-Chapter6 2024.pptx](<../Cuối Kỳ/Lý thuyết/%23Week08-Chapter6 2024.pptx>) | Ch6 | [67 slide](<../Cuối Kỳ/Lý thuyết/pdf/W08.md>) |
+| W09 | [#Week09-Chapter7 2024.pptx](<../Cuối Kỳ/Lý thuyết/%23Week09-Chapter7 2024.pptx>) | Ch7 | [72 slide](<../Cuối Kỳ/Lý thuyết/pdf/W09.md>) |
+| W10 | [#Week10-Chapter8 2024.pptx](<../Cuối Kỳ/Lý thuyết/%23Week10-Chapter8 2024.pptx>) | Ch8 | [50 slide](<../Cuối Kỳ/Lý thuyết/pdf/W10.md>) |
+
+Số slide tính từ 1 theo thứ tự trình chiếu. [Chỉ mục bản trích](<../Cuối Kỳ/Lý thuyết/pdf/index.md>) đánh dấu slide có hình, bảng, công thức hoặc ít chữ. Với hình, sơ đồ và bố cục công thức, tra PPTX gốc. [Manifest](<../Cuối Kỳ/Lý thuyết/pdf/manifest.json>) lưu SHA-256 và số slide.
+
+Các điểm cần tra lại nằm ngay trong bài. Ví dụ [Ch5.5](../output/chuong-5/5.5-giai-phap-phan-cung.md) ghi rõ W06 slide 56 chỉ giao tự nghiên cứu ba mục. [Ch6.2](../output/chuong-6/6.2-mo-hinh-hoa-he-thong.md) và [Ch6.6](../output/chuong-6/6.6-giai-thuat-yeu-cau-tai-nguyen.md) ghi các điểm lệch giữa chữ, hình và phép tính trong W08 slide 19, 47, 49.
+
+## Bài tập và đề thi
+
+[Chỉ mục bài tập trong slide và đề thi](<../Cuối Kỳ/Đề thi/README.md>) ghi vị trí bài tập và tên 5 PDF đã có. [Chỉ mục câu theo chương](<../Cuối Kỳ/Đề thi/theo-chuong/README.md>) dẫn mã đề, trang PDF tính từ 1 và số câu. Bản chữ đề và manifest lưu trong [cache](<../Cuối Kỳ/Đề thi/cache/>). Tra bản chữ một trang khi cần, đối chiếu hình, bảng, công thức và OCR với PDF gốc.
+
+[Chỉ mục nguồn giữa kỳ](../.GK-Backup/memory/nguon-va-pham-vi.md) dùng để tra kiến thức nền.

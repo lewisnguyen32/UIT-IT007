@@ -1,0 +1,2053 @@
+{
+  "extraction_version": "1.3",
+  "sources": [
+    {
+      "source": "Cuối Kỳ/Lý thuyết/#Week06-Chapter5-1 2024.pptx",
+      "sha256": "e1fdf4db0184934e2d6c50695baca38ccf70258e359b735cd2aec88a871c8a04",
+      "size_bytes": 5694587,
+      "mtime_ns": 1795782828822377600,
+      "slide_count": 67,
+      "extraction_version": "1.3",
+      "extractor_sha256": "dfe6e6ad8e524db8acc6afe6475eb8d02cea18384589f6bf8233e9d068e658b6",
+      "output": "Cuối Kỳ/Lý thuyết/pdf/W06.md",
+      "slides": [
+        {
+          "number": 1,
+          "title": "HỆ ĐIỀU HÀNH",
+          "flags": []
+        },
+        {
+          "number": 2,
+          "title": "Trình bày được khái niệm race condition và mô tả được vấn đề vùng tranh chấp",
+          "flags": []
+        },
+        {
+          "number": 3,
+          "title": "Race condition",
+          "flags": []
+        },
+        {
+          "number": 4,
+          "title": "RACE CONDITION",
+          "flags": []
+        },
+        {
+          "number": 5,
+          "title": "5.1.1. Bài toán Producer vs. Consumer",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "5.1.1. Bài toán Producer vs. Consumer",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "5.1.1. Bài toán Producer vs. Consumer",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "buffer[8]",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "5.1.1. Bài toán Producer vs. Consumer",
+          "flags": []
+        },
+        {
+          "number": 10,
+          "title": "5.1.1. Bài toán Producer vs. Consumer",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "5.1.1. Bài toán Producer vs. Consumer",
+          "flags": []
+        },
+        {
+          "number": 12,
+          "title": "RACE CONDITION",
+          "flags": []
+        },
+        {
+          "number": 13,
+          "title": "5.1.2. Bài toán cấp phát PID",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "5.1.3. Race condition",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "5.1.3. Race condition",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "5.1.3. Race condition",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "VẤN ĐỀ VÙNG TRANH CHẤP",
+          "flags": []
+        },
+        {
+          "number": 18,
+          "title": "5.2 Vấn đề vùng tranh chấp",
+          "flags": []
+        },
+        {
+          "number": 19,
+          "title": "5.2 Vấn đề vùng tranh chấp",
+          "flags": []
+        },
+        {
+          "number": 20,
+          "title": "5.3.1. Yêu cầu dành cho lời giải",
+          "flags": []
+        },
+        {
+          "number": 21,
+          "title": "5.3.1. Yêu cầu dành cho lời giải",
+          "flags": []
+        },
+        {
+          "number": 22,
+          "title": "5.3.1. Yêu cầu dành cho lời giải",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "5.3.1. Yêu cầu dành cho lời giải",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 24,
+          "title": "5.3.1. Yêu cầu dành cho lời giải",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 25,
+          "title": "5.3.1. Yêu cầu dành cho lời giải",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "5.3.2. Phân loại giải pháp",
+          "flags": []
+        },
+        {
+          "number": 27,
+          "title": "5.3.2. Phân loại giải pháp",
+          "flags": []
+        },
+        {
+          "number": 28,
+          "title": "5.3.2. Phân loại giải pháp",
+          "flags": []
+        },
+        {
+          "number": 29,
+          "title": "5.3.3. Giải pháp cấm ngắt",
+          "flags": []
+        },
+        {
+          "number": 30,
+          "title": "5.3.3. Cấm ngắt",
+          "flags": []
+        },
+        {
+          "number": 31,
+          "title": "5.4.1. Giải pháp phần mềm 1",
+          "flags": []
+        },
+        {
+          "number": 32,
+          "title": "5.4.1. Giải pháp phần mềm 1",
+          "flags": []
+        },
+        {
+          "number": 33,
+          "title": "5.4.1. Giải pháp phần mềm 1",
+          "flags": []
+        },
+        {
+          "number": 34,
+          "title": "5.4.1. Giải pháp phần mềm 1",
+          "flags": []
+        },
+        {
+          "number": 35,
+          "title": "5.4.1. Giải pháp phần mềm 1",
+          "flags": []
+        },
+        {
+          "number": 36,
+          "title": "5.4.1. Giải pháp phần mềm 1",
+          "flags": []
+        },
+        {
+          "number": 37,
+          "title": "5.4.2. Giải pháp phần mềm 2",
+          "flags": []
+        },
+        {
+          "number": 38,
+          "title": "5.4.2. Giải pháp phần mềm 2",
+          "flags": []
+        },
+        {
+          "number": 39,
+          "title": "5.4.2. Giải pháp phần mềm 2",
+          "flags": []
+        },
+        {
+          "number": 40,
+          "title": "5.4.2. Giải pháp phần mềm 2",
+          "flags": []
+        },
+        {
+          "number": 41,
+          "title": "5.4.3. Giải pháp Peterson",
+          "flags": []
+        },
+        {
+          "number": 42,
+          "title": "5.4.3. Giải pháp Peterson",
+          "flags": []
+        },
+        {
+          "number": 43,
+          "title": "5.4.3. Giải pháp Peterson",
+          "flags": []
+        },
+        {
+          "number": 44,
+          "title": "5.4.3. Giải pháp Peterson",
+          "flags": []
+        },
+        {
+          "number": 45,
+          "title": "5.4.3. Giải pháp Peterson",
+          "flags": []
+        },
+        {
+          "number": 46,
+          "title": "5.4.3. Giải pháp Peterson",
+          "flags": []
+        },
+        {
+          "number": 47,
+          "title": "5.4.4. Giải pháp Peterson và kiến trúc hiện đại",
+          "flags": []
+        },
+        {
+          "number": 48,
+          "title": "5.4.4. Giải pháp Peterson và kiến trúc hiện đại",
+          "flags": []
+        },
+        {
+          "number": 49,
+          "title": "5.4.4. Giải pháp Peterson và kiến trúc hiện đại",
+          "flags": []
+        },
+        {
+          "number": 50,
+          "title": "5.4.4. Giải pháp Peterson và kiến trúc hiện đại",
+          "flags": []
+        },
+        {
+          "number": 51,
+          "title": "5.4.4. Giải pháp Peterson và kiến trúc hiện đại",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 52,
+          "title": "5.5.1. Memory Barrier",
+          "flags": []
+        },
+        {
+          "number": 53,
+          "title": "5.5.1. Memory Barrier",
+          "flags": []
+        },
+        {
+          "number": 54,
+          "title": "5.5.1. Memory Barrier",
+          "flags": []
+        },
+        {
+          "number": 55,
+          "title": "5.5.1. Memory Barrier",
+          "flags": []
+        },
+        {
+          "number": 56,
+          "title": "5.5.2. Lệnh phần cứng: test_and_set",
+          "flags": []
+        },
+        {
+          "number": 57,
+          "title": "5.6.1. Định nghĩa mutex locks",
+          "flags": []
+        },
+        {
+          "number": 58,
+          "title": "5.6.1. Định nghĩa mutex locks",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 59,
+          "title": "5.6.1. Định nghĩa mutex locks",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 60,
+          "title": "5.6.1. Định nghĩa mutex locks",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 61,
+          "title": "5.6.2. Mutex locks không busy waiting",
+          "flags": []
+        },
+        {
+          "number": 62,
+          "title": "5.6.2. Mutex locks không busy waiting",
+          "flags": []
+        },
+        {
+          "number": 63,
+          "title": "5.6.2. Mutex locks không busy waiting",
+          "flags": []
+        },
+        {
+          "number": 64,
+          "title": "5.6.3. Cách sử dụng mutex locks",
+          "flags": []
+        },
+        {
+          "number": 65,
+          "title": "5.6.3. Cách sử dụng mutex locks",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 66,
+          "title": "Tóm tắt lại nội dung buổi học",
+          "flags": []
+        },
+        {
+          "number": 67,
+          "title": "THẢO LUẬN",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Cuối Kỳ/Lý thuyết/#Week07-Chapter5-2 2024.pptx",
+      "sha256": "13c6de611d37fa2eaf3acf2e4e8ae835f83c18a2158192025dc13fdb9dd07144",
+      "size_bytes": 6187639,
+      "mtime_ns": 1795782831987046800,
+      "slide_count": 72,
+      "extraction_version": "1.3",
+      "extractor_sha256": "dfe6e6ad8e524db8acc6afe6475eb8d02cea18384589f6bf8233e9d068e658b6",
+      "output": "Cuối Kỳ/Lý thuyết/pdf/W07.md",
+      "slides": [
+        {
+          "number": 1,
+          "title": "HỆ ĐIỀU HÀNH",
+          "flags": []
+        },
+        {
+          "number": 2,
+          "title": "Diễn tả được cơ chế hoạt động của semaphore và monitor trong việc giải quyết bài toán vùng tranh chấp",
+          "flags": []
+        },
+        {
+          "number": 3,
+          "title": "Semaphore",
+          "flags": []
+        },
+        {
+          "number": 4,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": []
+        },
+        {
+          "number": 5,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": []
+        },
+        {
+          "number": 9,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": []
+        },
+        {
+          "number": 10,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": []
+        },
+        {
+          "number": 11,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": []
+        },
+        {
+          "number": 12,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": []
+        },
+        {
+          "number": 13,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": []
+        },
+        {
+          "number": 14,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": []
+        },
+        {
+          "number": 15,
+          "title": "5.7.1. Định nghĩa semaphore",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "5.7.2. Phân loại semaphore",
+          "flags": []
+        },
+        {
+          "number": 17,
+          "title": "5.7.2. Phân loại semaphore",
+          "flags": []
+        },
+        {
+          "number": 18,
+          "title": "5.7.3. Hiện thực semaphore",
+          "flags": []
+        },
+        {
+          "number": 19,
+          "title": "5.7.3. Hiện thực semaphore",
+          "flags": [
+            "bảng",
+            "ô gộp; xem bảng gốc"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "5.7.3. Hiện thực semaphore",
+          "flags": []
+        },
+        {
+          "number": 21,
+          "title": "5.7.3. Hiện thực semaphore",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "5.7.3. Hiện thực semaphore",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "5.7.4. Ứng dụng semaphore",
+          "flags": []
+        },
+        {
+          "number": 24,
+          "title": "5.7.4. Ứng dụng semaphore",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 25,
+          "title": "5.7.4. Ứng dụng semaphore",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "5.7.4. Ứng dụng semaphore",
+          "flags": []
+        },
+        {
+          "number": 27,
+          "title": "5.7.5. Một số nhận xét về semaphore",
+          "flags": []
+        },
+        {
+          "number": 28,
+          "title": "5.7.5. Một số nhận xét về semaphore",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 29,
+          "title": "5.7.5. Một số nhận xét về semaphore",
+          "flags": []
+        },
+        {
+          "number": 30,
+          "title": "5.7.6. Các vấn đề khi sử dụng semaphore",
+          "flags": []
+        },
+        {
+          "number": 31,
+          "title": "5.7.6. Các vấn đề khi sử dụng semaphore",
+          "flags": []
+        },
+        {
+          "number": 32,
+          "title": "5.7.6. Các vấn đề khi sử dụng semaphore",
+          "flags": []
+        },
+        {
+          "number": 33,
+          "title": "5.8.1. Định nghĩa monitor",
+          "flags": []
+        },
+        {
+          "number": 34,
+          "title": "5.8.1. Định nghĩa monitor",
+          "flags": []
+        },
+        {
+          "number": 35,
+          "title": "5.8.1. Định nghĩa monitor",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 36,
+          "title": "5.8.1. Định nghĩa monitor",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 37,
+          "title": "5.8.2. Condition variable",
+          "flags": []
+        },
+        {
+          "number": 38,
+          "title": "5.8.2. Condition variable",
+          "flags": []
+        },
+        {
+          "number": 39,
+          "title": "5.8.2. Condition variable",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 40,
+          "title": "5.8.2. Condition variable",
+          "flags": []
+        },
+        {
+          "number": 41,
+          "title": "LIVENESS",
+          "flags": []
+        },
+        {
+          "number": 42,
+          "title": "5.9 Liveness",
+          "flags": []
+        },
+        {
+          "number": 43,
+          "title": "5.9 Liveness",
+          "flags": []
+        },
+        {
+          "number": 44,
+          "title": "5.10.1. Phát biểu bài toán bounded-buffer",
+          "flags": []
+        },
+        {
+          "number": 45,
+          "title": "5.10.1. Phát biểu bài toán bounded-buffer",
+          "flags": []
+        },
+        {
+          "number": 46,
+          "title": "5.10.1. Phát biểu bài toán bounded-buffer",
+          "flags": []
+        },
+        {
+          "number": 47,
+          "title": "5.10.2. Giải pháp cho bài toán bounded-buffer",
+          "flags": []
+        },
+        {
+          "number": 48,
+          "title": "5.10.2. Giải pháp cho bài toán bounded-buffer",
+          "flags": []
+        },
+        {
+          "number": 49,
+          "title": "5.10.2. Giải pháp cho bài toán bounded-buffer",
+          "flags": []
+        },
+        {
+          "number": 50,
+          "title": "5.10.2. Giải pháp cho bài toán bounded-buffer",
+          "flags": []
+        },
+        {
+          "number": 51,
+          "title": "5.10.3. Các lỗi thường gặp",
+          "flags": []
+        },
+        {
+          "number": 52,
+          "title": "5.10.3. Các lỗi thường gặp",
+          "flags": []
+        },
+        {
+          "number": 53,
+          "title": "5.10.3. Các lỗi thường gặp",
+          "flags": []
+        },
+        {
+          "number": 54,
+          "title": "5.11.1. Phát biểu bài toán Readers-Writers",
+          "flags": []
+        },
+        {
+          "number": 55,
+          "title": "5.11.1. Phát biểu bài toán Readers-Writers",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 56,
+          "title": "5.11.1. Phát biểu bài toán Readers-Writers",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 57,
+          "title": "5.11.1. Phát biểu bài toán Readers-Writers",
+          "flags": []
+        },
+        {
+          "number": 58,
+          "title": "5.11.2. Giải pháp cho bài toán Readers-Writers",
+          "flags": []
+        },
+        {
+          "number": 59,
+          "title": "5.11.2. Giải pháp cho bài toán Readers-Writers",
+          "flags": []
+        },
+        {
+          "number": 60,
+          "title": "5.11.2. Giải pháp cho bài toán Readers-Writers",
+          "flags": []
+        },
+        {
+          "number": 61,
+          "title": "5.12.1. Phát biểu bài toán Dining-Philosopher",
+          "flags": []
+        },
+        {
+          "number": 62,
+          "title": "5.12.1. Phát biểu bài toán Dining-Philosopher",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 63,
+          "title": "5.12.1. Phát biểu bài toán Dining-Philosopher",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 64,
+          "title": "5.12.2. Giải pháp cho bài toán Dining-Philosopher",
+          "flags": []
+        },
+        {
+          "number": 65,
+          "title": "5.12.2. Giải pháp cho bài toán Dining-Philosopher",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 66,
+          "title": "5.12.2. Giải pháp cho bài toán Dining-Philosopher",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 67,
+          "title": "5.12.2. Giải pháp cho bài toán Dining-Philosopher",
+          "flags": []
+        },
+        {
+          "number": 68,
+          "title": "5.12.2. Giải pháp cho bài toán Dining-Philosopher",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 69,
+          "title": "5.12.2. Giải pháp cho bài toán Dining-Philosopher",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 70,
+          "title": "5.12.2. Giải pháp cho bài toán Dining-Philosopher",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 71,
+          "title": "Tóm tắt lại nội dung buổi học",
+          "flags": []
+        },
+        {
+          "number": 72,
+          "title": "THẢO LUẬN",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Cuối Kỳ/Lý thuyết/#Week08-Chapter6 2024.pptx",
+      "sha256": "96eea588d378d40a8a40f882aeb57025f8519a26df88121d2b3ff12d4b90ee9b",
+      "size_bytes": 3500115,
+      "mtime_ns": 1795782837485873000,
+      "slide_count": 67,
+      "extraction_version": "1.3",
+      "extractor_sha256": "dfe6e6ad8e524db8acc6afe6475eb8d02cea18384589f6bf8233e9d068e658b6",
+      "output": "Cuối Kỳ/Lý thuyết/pdf/W08.md",
+      "slides": [
+        {
+          "number": 1,
+          "title": "HỆ ĐIỀU HÀNH",
+          "flags": []
+        },
+        {
+          "number": 2,
+          "title": "Hiểu được vấn đề bài toán deadlock và các tính chất của deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Vấn đề deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 4,
+          "title": "6.1.1. Vấn đề Deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 5,
+          "title": "6.1.1. Vấn đề deadlock",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "6.1.1. Vấn đề deadlock",
+          "flags": []
+        },
+        {
+          "number": 7,
+          "title": "6.1.1. Vấn đề deadlock",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "6.1.2. Định nghĩa",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "6.1.2. Định nghĩa",
+          "flags": []
+        },
+        {
+          "number": 10,
+          "title": "6.1.3. Điều kiện cần để xảy ra deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "6.1.3. Điều kiện cần để xảy ra deadlock",
+          "flags": []
+        },
+        {
+          "number": 12,
+          "title": "6.1.3. Điều kiện cần để xảy ra deadlock",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "MÔ HÌNH HÓA HỆ THỐNG",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "6.2. Mô hình hóa hệ thống",
+          "flags": []
+        },
+        {
+          "number": 15,
+          "title": "6.2.1. Đồ thị cấp phát tài nguyên RAG",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "6.2.1. Đồ thị cấp phát tài nguyên - RAG",
+          "flags": []
+        },
+        {
+          "number": 17,
+          "title": "6.2.1. Đồ thị cấp phát tài nguyên - RAG",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "6.2.2. Các ví dụ",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "6.2.2. Các ví dụ",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 20,
+          "title": "6.2.2. Các ví dụ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "6.2.2. Các ví dụ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "6.2.3. RAG và deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "6.2.3. RAG và deadlock",
+          "flags": []
+        },
+        {
+          "number": 24,
+          "title": "Bài tập 1",
+          "flags": []
+        },
+        {
+          "number": 25,
+          "title": "CÁC PHƯƠNG PHÁP GIẢI QUYẾT DEADLOCK",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "6.3. Các phương pháp giải quyết deadlock",
+          "flags": []
+        },
+        {
+          "number": 27,
+          "title": "6.3.1. Ngăn deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 28,
+          "title": "6.3.1. Ngăn deadlock",
+          "flags": []
+        },
+        {
+          "number": 29,
+          "title": "6.3.1. Ngăn deadlock",
+          "flags": []
+        },
+        {
+          "number": 30,
+          "title": "6.3.1. Ngăn deadlock",
+          "flags": []
+        },
+        {
+          "number": 31,
+          "title": "6.3.1. Ngăn deadlock",
+          "flags": []
+        },
+        {
+          "number": 32,
+          "title": "6.3.2. Tránh deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 33,
+          "title": "6.3.2. Tránh deadlock",
+          "flags": []
+        },
+        {
+          "number": 34,
+          "title": "6.3.2.1. Trạng thái safe và unsafe",
+          "flags": []
+        },
+        {
+          "number": 35,
+          "title": "6.3.2.1. Trạng thái safe và unsafe",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 36,
+          "title": "6.3.2.1. Trạng thái safe và unsafe",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 37,
+          "title": "6.3.2.2. Trạng thái safe/unsafe và deadlock",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 38,
+          "title": "6.3.2.3. Các giải thuật tránh deadlock",
+          "flags": []
+        },
+        {
+          "number": 39,
+          "title": "6.3.2.3. Các giải thuật tránh deadlock",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 40,
+          "title": "6.3.2.3. Các giải thuật tránh deadlock",
+          "flags": []
+        },
+        {
+          "number": 41,
+          "title": "Cấu trúc dữ liệu cho giải thuật Banker",
+          "flags": []
+        },
+        {
+          "number": 42,
+          "title": "Giải thuật an toàn",
+          "flags": []
+        },
+        {
+          "number": 43,
+          "title": "Giải thuật an toàn - Ví dụ",
+          "flags": [
+            "bảng",
+            "ô gộp; xem bảng gốc"
+          ]
+        },
+        {
+          "number": 44,
+          "title": "Giải thuật an toàn - Ví dụ",
+          "flags": [
+            "bảng",
+            "ô gộp; xem bảng gốc"
+          ]
+        },
+        {
+          "number": 45,
+          "title": "Giải thuật yêu cầu tài nguyên cho tiến trình Pi",
+          "flags": []
+        },
+        {
+          "number": 46,
+          "title": "Giải thuật yêu cầu tài nguyên cho tiến trình Pi",
+          "flags": []
+        },
+        {
+          "number": 47,
+          "title": "Ví dụ: P1 yêu cầu (1, 0, 2)",
+          "flags": [
+            "bảng",
+            "ô gộp; xem bảng gốc"
+          ]
+        },
+        {
+          "number": 48,
+          "title": "Ví dụ: P1 yêu cầu (1, 0, 2)",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 49,
+          "title": "Ví dụ: P4 yêu cầu (3, 3, 0)",
+          "flags": [
+            "bảng",
+            "ô gộp; xem bảng gốc"
+          ]
+        },
+        {
+          "number": 50,
+          "title": "6.3.3. Phát hiện deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 51,
+          "title": "6.3.3. Phát hiện deadlock",
+          "flags": []
+        },
+        {
+          "number": 52,
+          "title": "6.3.3. Phát hiện deadlock",
+          "flags": []
+        },
+        {
+          "number": 53,
+          "title": "6.3.3. Phát hiện deadlock",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 54,
+          "title": "6.3.3. Phát hiện deadlock",
+          "flags": []
+        },
+        {
+          "number": 55,
+          "title": "6.3.3.1. Giải thuật phát hiện deadlock",
+          "flags": []
+        },
+        {
+          "number": 56,
+          "title": "6.3.3.1. Giải thuật phát hiện deadlock",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 57,
+          "title": "6.3.3.1. Giải thuật phát hiện deadlock - Ví dụ",
+          "flags": [
+            "bảng",
+            "ô gộp; xem bảng gốc"
+          ]
+        },
+        {
+          "number": 58,
+          "title": "6.3.3.1. Giải thuật phát hiện deadlock - Ví dụ",
+          "flags": [
+            "bảng",
+            "ô gộp; xem bảng gốc"
+          ]
+        },
+        {
+          "number": 59,
+          "title": "6.3.3.2. Phục hồi deadlock",
+          "flags": []
+        },
+        {
+          "number": 60,
+          "title": "6.3.3.2. Phục hồi deadlock",
+          "flags": []
+        },
+        {
+          "number": 61,
+          "title": "6.3.3.2. Phục hồi deadlock",
+          "flags": []
+        },
+        {
+          "number": 62,
+          "title": "Lấy tại tài nguyên",
+          "flags": []
+        },
+        {
+          "number": 63,
+          "title": "Tóm tắt lại nội dung buổi học",
+          "flags": []
+        },
+        {
+          "number": 64,
+          "title": "Bài tập 2",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 65,
+          "title": "Bài tập 3",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 66,
+          "title": "Bài tập 4",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 67,
+          "title": "THẢO LUẬN",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Cuối Kỳ/Lý thuyết/#Week09-Chapter7 2024.pptx",
+      "sha256": "43491065e0b861c1ec085d6a3a1951b8a5c5ee4e708810ee31cfe0a134043e88",
+      "size_bytes": 4017356,
+      "mtime_ns": 1795782840101131200,
+      "slide_count": 72,
+      "extraction_version": "1.3",
+      "extractor_sha256": "dfe6e6ad8e524db8acc6afe6475eb8d02cea18384589f6bf8233e9d068e658b6",
+      "output": "Cuối Kỳ/Lý thuyết/pdf/W09.md",
+      "slides": [
+        {
+          "number": 1,
+          "title": "HỆ ĐIỀU HÀNH",
+          "flags": []
+        },
+        {
+          "number": 2,
+          "title": "Các nội dung đã học",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Hiểu được các khái niệm cơ sở về bộ nhớ",
+          "flags": []
+        },
+        {
+          "number": 4,
+          "title": "Khái niệm cơ sở",
+          "flags": []
+        },
+        {
+          "number": 5,
+          "title": "KHÁI NIỆM CƠ SỞ",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "7.1. Khái niệm cơ sở",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 7,
+          "title": "7.1. Khái niệm cơ sở",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 8,
+          "title": "7.1. Khái niệm cơ sở",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 9,
+          "title": "7.1. Khái niệm cơ sở",
+          "flags": []
+        },
+        {
+          "number": 10,
+          "title": "7.1. Khái niệm cơ sở",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 11,
+          "title": "CÁC KIỂU ĐỊA CHỈ NHỚ",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "7.2. Các kiểu địa chỉ nhớ",
+          "flags": []
+        },
+        {
+          "number": 13,
+          "title": "7.2. Các kiểu địa chỉ nhớ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 14,
+          "title": "7.2. Các kiểu địa chỉ nhớ",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "Cơ chế thực hiện linking",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Nạp chương trình vào bộ nhớ",
+          "flags": []
+        },
+        {
+          "number": 17,
+          "title": "7.3.1. Chuyển đổi địa chỉ",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "7.3.1. Chuyển đổi địa chỉ",
+          "flags": []
+        },
+        {
+          "number": 19,
+          "title": "7.3.1. Chuyển đổi địa chỉ",
+          "flags": []
+        },
+        {
+          "number": 20,
+          "title": "7.3.1. Chuyển đổi địa chỉ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 21,
+          "title": "7.3.1. Chuyển đổi địa chỉ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "7.3.1. Chuyển đổi địa chỉ",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 23,
+          "title": "7.3.2. Dynamic linking",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 24,
+          "title": "7.3.2. Dynamic linking",
+          "flags": []
+        },
+        {
+          "number": 25,
+          "title": "7.3.2. Dynamic linking",
+          "flags": []
+        },
+        {
+          "number": 26,
+          "title": "7.3.3. Dynamic Loading",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 27,
+          "title": "7.3.3. Dynamic loading",
+          "flags": []
+        },
+        {
+          "number": 28,
+          "title": "MÔ HÌNH QUẢN LÝ BỘ NHỚ",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 29,
+          "title": "7.4. Mô hình quản lý bộ nhớ",
+          "flags": []
+        },
+        {
+          "number": 30,
+          "title": "7.4. Mô hình quản lý bộ nhớ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 31,
+          "title": "7.4. Mô hình quản lý bộ nhớ",
+          "flags": []
+        },
+        {
+          "number": 32,
+          "title": "7.4. Mô hình quản lý bộ nhớ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 33,
+          "title": "7.4.1. Fixed partitioning",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 34,
+          "title": "7.4.1. Fixed partitioning",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 35,
+          "title": "7.4.1. Fixed partitioning - Chiến lược placement",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 36,
+          "title": "7.4.1. Fixed partitioning - Chiến lược placement",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 37,
+          "title": "7.4.2. Dynamic partitioning",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 38,
+          "title": "7.4.2. Dynamic partitioning",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 39,
+          "title": "7.4.2. Dynamic partitioning - Chiến lược placement",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 40,
+          "title": "CƠ CHẾ PHÂN TRANG",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 41,
+          "title": "7.5. Cơ chế phân trang",
+          "flags": []
+        },
+        {
+          "number": 42,
+          "title": "7.5. Cơ chế phân trang",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 43,
+          "title": "7.5.1. Chuyển đổi địa chỉ trong paging",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 44,
+          "title": "7.5.1. Chuyển đổi địa chỉ trong paging",
+          "flags": []
+        },
+        {
+          "number": 45,
+          "title": "7.5.1. Chuyển đổi địa chỉ trong paging",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 46,
+          "title": "7.5.1. Chuyển đổi địa chỉ trong paging",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 47,
+          "title": "7.5. Cơ chế phân trang",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 48,
+          "title": "7.5.2. Cài đặt bảng trang",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 49,
+          "title": "7.5.2. Cài đặt bảng trang (paging hardware)",
+          "flags": []
+        },
+        {
+          "number": 50,
+          "title": "7.5.2. Cài đặt bảng trang",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 51,
+          "title": "7.5.2. Cài đặt bảng trang",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 52,
+          "title": "7.5.3. Effective Access Time (EAT)",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 53,
+          "title": "7.5.3. Effective access time (EAT)",
+          "flags": []
+        },
+        {
+          "number": 54,
+          "title": "7.5.3. Effective access time (EAT)",
+          "flags": []
+        },
+        {
+          "number": 55,
+          "title": "7.5.4. Tổ chức bảng trang",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 56,
+          "title": "7.5.4. Tổ chức bảng trang",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 57,
+          "title": "7.5.4. Tổ chức bảng trang",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 58,
+          "title": "7.5.4. Tổ chức bảng trang",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 59,
+          "title": "7.5.5. Bảo vệ bộ nhớ",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 60,
+          "title": "7.5.5. Bảo vệ bộ nhớ",
+          "flags": []
+        },
+        {
+          "number": 61,
+          "title": "Bảo vệ bằng valid / invalid bit",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 62,
+          "title": "7.5.5. Bảo vệ bộ nhớ - Chia sẻ các trang nhớ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 63,
+          "title": "Cơ chế hoán vị (swapping)",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 64,
+          "title": "7.6. Cơ chế hoán vị (swapping)",
+          "flags": []
+        },
+        {
+          "number": 65,
+          "title": "7.6. Cơ chế hoán vị (swapping)",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 66,
+          "title": "Tóm tắt lại nội dung buổi học",
+          "flags": []
+        },
+        {
+          "number": 67,
+          "title": "Bài tập 1",
+          "flags": []
+        },
+        {
+          "number": 68,
+          "title": "Bài tập 2",
+          "flags": []
+        },
+        {
+          "number": 69,
+          "title": "Bài tập 3",
+          "flags": []
+        },
+        {
+          "number": 70,
+          "title": "Bài tập 4",
+          "flags": []
+        },
+        {
+          "number": 71,
+          "title": "Bài tập 5",
+          "flags": []
+        },
+        {
+          "number": 72,
+          "title": "THẢO LUẬN",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        }
+      ]
+    },
+    {
+      "source": "Cuối Kỳ/Lý thuyết/#Week10-Chapter8 2024.pptx",
+      "sha256": "90a6b07d5935cea95043a024a38dcd0fedc9e7ff0c366cdb8ab5023569da9701",
+      "size_bytes": 2999964,
+      "mtime_ns": 1795782842561101200,
+      "slide_count": 50,
+      "extraction_version": "1.3",
+      "extractor_sha256": "dfe6e6ad8e524db8acc6afe6475eb8d02cea18384589f6bf8233e9d068e658b6",
+      "output": "Cuối Kỳ/Lý thuyết/pdf/W10.md",
+      "slides": [
+        {
+          "number": 1,
+          "title": "HỆ ĐIỀU HÀNH",
+          "flags": []
+        },
+        {
+          "number": 2,
+          "title": "Các nội dung đã học",
+          "flags": []
+        },
+        {
+          "number": 3,
+          "title": "Hiểu được các khái niệm tổng quan về bộ nhớ ảo",
+          "flags": []
+        },
+        {
+          "number": 4,
+          "title": "Tổng quan về bộ nhớ ảo",
+          "flags": []
+        },
+        {
+          "number": 5,
+          "title": "Tổng quan về bộ nhớ ảo",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Nhắc lại về dynamic loading",
+          "flags": []
+        },
+        {
+          "number": 7,
+          "title": "8.1 Tổng quan về bộ nhớ ảo",
+          "flags": []
+        },
+        {
+          "number": 8,
+          "title": "8.1 Tổng quan về bộ nhớ ảo",
+          "flags": []
+        },
+        {
+          "number": 9,
+          "title": "Cài đặt bộ nhớ ảo",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 10,
+          "title": "8.2.1 Cài đặt bộ nhớ ảo",
+          "flags": []
+        },
+        {
+          "number": 11,
+          "title": "8.2.1 Cài đặt bộ nhớ ảo",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 12,
+          "title": "Cài đặt bộ nhớ ảo",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 13,
+          "title": "8.2.2 Phân trang theo yêu cầu",
+          "flags": []
+        },
+        {
+          "number": 14,
+          "title": "8.2.2 Phân trang theo yêu cầu",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 15,
+          "title": "8.2.2 Phân trang theo yêu cầu",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 16,
+          "title": "Cài đặt bộ nhớ ảo",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 17,
+          "title": "8.2.3 Thay thế trang nhớ",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 18,
+          "title": "8.2.3 Thay thế trang nhớ",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 19,
+          "title": "8.2.3 Thay thế trang nhớ",
+          "flags": []
+        },
+        {
+          "number": 20,
+          "title": "8.2.3 Thay thế trang nhớ",
+          "flags": []
+        },
+        {
+          "number": 21,
+          "title": "Các giải thuật thay trang",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 22,
+          "title": "8.3.1 Các giải thuật thay trang",
+          "flags": []
+        },
+        {
+          "number": 23,
+          "title": "Các giải thuật thay trang",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 24,
+          "title": "8.3.2 Giải thuật thay trang FIFO",
+          "flags": []
+        },
+        {
+          "number": 25,
+          "title": "8.3.2 Giải thuật thay trang FIFO",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 26,
+          "title": "Các giải thuật thay trang",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 27,
+          "title": "8.3.3 Nghịch lý Belady",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 28,
+          "title": "8.3.3 Nghịch lý Belady",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 29,
+          "title": "Các giải thuật thay trang",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 30,
+          "title": "8.3.4 Giải thuật thay trang OPT",
+          "flags": [
+            "bảng",
+            "media/hình"
+          ]
+        },
+        {
+          "number": 31,
+          "title": "Các giải thuật thay trang",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 32,
+          "title": "8.3.5 Giải thuật thay trang LRU",
+          "flags": [
+            "bảng"
+          ]
+        },
+        {
+          "number": 33,
+          "title": "8.3.5 Giải thuật thay trang LRU",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 34,
+          "title": "Vấn đề cấp phát Frames",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 35,
+          "title": "8.4.1 Số lượng frame cấp cho tiến trình",
+          "flags": []
+        },
+        {
+          "number": 36,
+          "title": "Vấn đề cấp phát Frames",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 37,
+          "title": "8.4.2 Chiến lược cấp phát tĩnh",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 38,
+          "title": "Vấn đề Thrashing",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 39,
+          "title": "8.5.1 Trì trệ trên toàn bộ hệ thống",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 40,
+          "title": "Vấn đề Thrashing",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 41,
+          "title": "8.5.2 Mô hình cục bộ",
+          "flags": []
+        },
+        {
+          "number": 42,
+          "title": "Vấn đề Thrashing",
+          "flags": [
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        },
+        {
+          "number": 43,
+          "title": "8.5.3 Giải pháp tập làm việc",
+          "flags": []
+        },
+        {
+          "number": 44,
+          "title": "8.5.3 Giải pháp tập làm việc",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 45,
+          "title": "8.5.3 Giải pháp tập làm việc",
+          "flags": [
+            "media/hình"
+          ]
+        },
+        {
+          "number": 46,
+          "title": "8.5.3 Giải pháp tập làm việc",
+          "flags": []
+        },
+        {
+          "number": 47,
+          "title": "8.5.3 Giải pháp tập làm việc",
+          "flags": []
+        },
+        {
+          "number": 48,
+          "title": "Tóm tắt lại nội dung buổi học",
+          "flags": []
+        },
+        {
+          "number": 49,
+          "title": "Bài tập",
+          "flags": []
+        },
+        {
+          "number": 50,
+          "title": "THẢO LUẬN",
+          "flags": [
+            "media/hình",
+            "ít hoặc không có chữ nội dung; xem slide gốc"
+          ]
+        }
+      ]
+    }
+  ]
+}

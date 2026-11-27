@@ -1,0 +1,203 @@
+[
+  {
+    "q": "1",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "Điều kiện cần của deadlock (6.1)"
+  },
+  {
+    "q": "2",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "Thay trang OPT: chọn trang hy sinh (8.3)",
+    "note": "Dữ kiện chung trước câu 2–3."
+  },
+  {
+    "q": "3",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "Thay trang FIFO: đếm lỗi trước một lượt (8.3)",
+    "note": "Dữ kiện chung trước câu 2–3."
+  },
+  {
+    "q": "4",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Phát biểu về mutex và semaphore (5.6–5.7)"
+  },
+  {
+    "q": "5",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "TLB và thời gian truy cập hiệu dụng (7.5)"
+  },
+  {
+    "q": "6",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "Tên gọi và các loại địa chỉ (7.2)"
+  },
+  {
+    "q": "7",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Biến điều kiện của monitor (5.8)"
+  },
+  {
+    "q": "8",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "Tránh deadlock và trạng thái an toàn (6.4)"
+  },
+  {
+    "q": "9",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "Ràng buộc địa chỉ lúc biên dịch (7.3)"
+  },
+  {
+    "q": "10",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "Mục đích của giải thuật thay thế trang (8.2–8.3)"
+  },
+  {
+    "q": "11",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "Khái niệm và đặc điểm bộ nhớ ảo (8.1)"
+  },
+  {
+    "q": "12",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "Nhận diện cơ chế nạp thủ tục (7.3)"
+  },
+  {
+    "q": "13",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Công cụ hỗ trợ Peterson trên kiến trúc hiện đại (5.4–5.5)"
+  },
+  {
+    "q": "14",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Nhận diện lỗi truy cập đồng thời dữ liệu chia sẻ (5.1)"
+  },
+  {
+    "q": "15",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Nguyên nhân Peterson có thể hoạt động sai (5.4)"
+  },
+  {
+    "q": "16",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Đọc mã đồng bộ bounded buffer (5.9)",
+    "note": "Mã Producer và Consumer nằm trong hình của PDF."
+  },
+  {
+    "q": "17",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "9",
+    "topic": "Linux: vùng bộ nhớ vật lý (đối chiếu LMS 9.4)"
+  },
+  {
+    "q": "18",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "Tính chất đồ thị cấp phát tài nguyên (6.2)"
+  },
+  {
+    "q": "19",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "Phục hồi bằng chấm dứt tiến trình (6.8)"
+  },
+  {
+    "q": "20",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "9",
+    "topic": "Windows 10: thành phần ảo hóa (đối chiếu LMS 9.6)"
+  },
+  {
+    "q": "21",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "Nhận diện khái niệm nhóm trang được tham chiếu gần nhau (8.5)"
+  },
+  {
+    "q": "22",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "Phân vùng cố định và chọn first-fit (7.4)"
+  },
+  {
+    "q": "23",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "Tính chất đồ thị wait-for (6.7)"
+  },
+  {
+    "q": "24",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Dining Philosophers: deadlock và starvation (5.11)"
+  },
+  {
+    "q": "25",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Giá trị, khởi tạo và thao tác semaphore (5.7)"
+  },
+  {
+    "q": "1",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "6",
+    "topic": "Banker: kiểm một yêu cầu tài nguyên (6.6)",
+    "note": "Dùng bảng Allocation, Max và Available."
+  },
+  {
+    "q": "2",
+    "p": 5,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "Số địa chỉ ảo và số bit mục bảng trang (7.5)",
+    "note": "Hai ý a–b chung dữ kiện."
+  },
+  {
+    "q": "3",
+    "p": 5,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "Phân mảnh trong cơ chế phân trang (7.5)"
+  }
+]

@@ -1,0 +1,162 @@
+[
+  {
+    "q": "1",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.2 Điều kiện để cài đặt bộ nhớ ảo"
+  },
+  {
+    "q": "2",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.2 Phân biệt các kiểu địa chỉ nhớ"
+  },
+  {
+    "q": "3",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.2–5.3 Nhận diện đoạn mã thao tác trên dữ liệu chia sẻ"
+  },
+  {
+    "q": "4",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.1 Đặc điểm và lợi ích của bộ nhớ ảo"
+  },
+  {
+    "q": "5",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.1–6.4 Điều kiện deadlock và trạng thái an toàn"
+  },
+  {
+    "q": "6",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "Critical Region: ý nghĩa của câu lệnh có điều kiện",
+    "note": "Phép dựng region v when B do S chưa có mục giảng riêng trong bài soạn hiện hành"
+  },
+  {
+    "q": "7",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.4 So sánh giải pháp Peterson và Bakery"
+  },
+  {
+    "q": "8",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.5 Đọc mã đồng bộ bằng TestAndSet",
+    "note": "Xem hình mã nguồn; phần chi tiết TestAndSet chưa có trong slide đang dùng"
+  },
+  {
+    "q": "9",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.4 Nhận diện dạng phân mảnh bộ nhớ"
+  },
+  {
+    "q": "10",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 Tính thời gian truy xuất hiệu dụng với TLB"
+  },
+  {
+    "q": "11",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.5 Chọn giải thuật tránh deadlock cho tài nguyên có nhiều thực thể"
+  },
+  {
+    "q": "12",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.5/6.7 Phân tích cấp phát tài nguyên và câu hỏi deadlock",
+    "note": "Bảng cho Max, không cho Request hiện tại; cần làm rõ giả định trước khi chấm"
+  },
+  {
+    "q": "13",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.2–5.3 Điều kiện của lời giải vùng tranh chấp"
+  },
+  {
+    "q": "14",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.2 Đỉnh, cạnh và chu trình của đồ thị cấp phát tài nguyên"
+  },
+  {
+    "q": "15",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.3 Chọn trang hy sinh bằng LRU",
+    "note": "Dữ liệu chung ngay trước câu 15–16"
+  },
+  {
+    "q": "16",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.3 Đếm lỗi trang bằng OPT tại một mốc của chuỗi tham chiếu",
+    "note": "Dữ liệu chung ngay trước câu 15–16"
+  },
+  {
+    "q": "17",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.5 Mục tiêu của giải pháp tập làm việc"
+  },
+  {
+    "q": "18",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.3–6.7 So sánh ngăn, tránh và phát hiện deadlock"
+  },
+  {
+    "q": "19",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.7 Loại semaphore, hàng đợi và thao tác wait"
+  },
+  {
+    "q": "20",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.10 Vai trò semaphore wrt trong bài toán Reader–Writer",
+    "note": "Xem hình mã nguồn; kiểm tính duy nhất của đáp án trước khi chấm"
+  },
+  {
+    "q": "1",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "7.4 Cấp phát phân vùng cố định bằng first-fit và best-fit"
+  },
+  {
+    "q": "2",
+    "p": 4,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "7.5 Dựng bảng phân trang từ địa chỉ luận lý và vật lý"
+  }
+]

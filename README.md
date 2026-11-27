@@ -1,19 +1,31 @@
-# Ôn cuối kỳ Hệ điều hành — UIT
+# Ôn tập Hệ điều hành · UIT
 
-## Chỗ bỏ tài liệu
+Tài liệu ôn cuối kỳ **Chương 5–9**, chia theo mục LMS. Mỗi bài có từ khóa tiếng Anh, định nghĩa ngắn, dấu hiệu nhận biết và số slide để tra cứu.
 
-| Tài liệu | Thư mục |
+**[Mở mục lục ôn](output/THU_TU_HOC_HDH.md)** · [Bài tập và đề thi](<Cuối Kỳ/Đề thi/README.md>)
+
+## Các chương
+
+- [**Chương 5 · Đồng bộ tiến trình**](output/chuong-5/README.md) — Race condition, mutex, semaphore và các bài toán đồng bộ.
+- [**Chương 6 · Deadlock**](output/chuong-6/README.md) — Ngăn, tránh, phát hiện và phục hồi deadlock.
+- [**Chương 7 · Quản lý bộ nhớ**](output/chuong-7/README.md) — Địa chỉ nhớ, phân vùng, phân trang và swapping.
+- [**Chương 8 · Bộ nhớ ảo**](output/chuong-8/README.md) — Demand paging, thay trang, cấp phát frame và thrashing.
+- [**Chương 9 · Linux và Windows**](output/chuong-9/README.md) — Đã có mục lục 9.1–9.6, đang chờ PPTX.
+
+## Tài liệu và ghi chép
+
+| Nơi lưu | Công dụng |
 |---|---|
-| Slide, giáo trình, đề cương và ảnh mục lục LMS | [Cuối Kỳ/Lý thuyết/](<Cuối Kỳ/Lý thuyết/>) |
-| Đề thi PDF, ảnh đề và đáp án đi kèm nếu có | [Cuối Kỳ/Đề thi/](<Cuối Kỳ/Đề thi/>) |
+| [Cuối Kỳ/Lý thuyết/](<Cuối Kỳ/Lý thuyết/README.md>) | Slide gốc W06–W10 và hướng dẫn tra nguồn |
+| [Cuối Kỳ/Lý thuyết/pdf/](<Cuối Kỳ/Lý thuyết/pdf/index.md>) | Bản trích Markdown theo từng slide. Tra hình, sơ đồ và công thức trong PPTX gốc |
+| [Cuối Kỳ/Đề thi/](<Cuối Kỳ/Đề thi/README.md>) | Chỉ mục bài tập trong slide và đề thi PDF theo năm |
+| [Nguồn và phạm vi](memory/nguon-va-pham-vi.md) | Mã tài liệu, phạm vi cuối kỳ và ghi chú đối chiếu |
+| [Mốc học](memory.md) · [Sổ câu sai](memory/cau-sai.md) | Điểm dừng, câu đang chờ và các câu cần ôn lại |
+| [Bài ôn Ch1–4](.GK-Backup/output/THU_TU_HOC_HDH.md) | Hồ sơ giữa kỳ để tra lại kiến thức nền |
 
-Có thể giữ nguyên tên tệp và thư mục con theo năm. Sau khi bạn thêm tài liệu, mình sẽ lập chỉ mục theo nguồn và dùng mục LMS hoặc đề cương để xác định phạm vi. Khi luyện đề, mình sẽ dùng bộ bạn chọn.
+## Tự kiểm
 
-## Chỗ học và tra cứu
+- **Điền khuyết** · Đọc ý nghĩa hoặc chức năng rồi điền đủ thuật ngữ tiếng Anh từ 1–3 từ, hoặc một số theo câu hỏi. Mặc định ba ý mỗi lượt.
+- **Trắc nghiệm** · Chọn số câu và phạm vi muốn luyện, ví dụ 5 câu trong mục 5.6–5.7. Câu có thể tự soạn theo dạng đề hoặc chọn từ [chỉ mục đề theo chương](<Cuối Kỳ/Đề thi/theo-chuong/README.md>) khi phù hợp.
 
-- [Mốc học và câu đang chờ](memory.md).
-- [Mục lục ôn cuối kỳ](output/THU_TU_HOC_HDH.md).
-- [Nguồn và phạm vi](memory/nguon-va-pham-vi.md).
-- [Chỉ mục câu sai](memory/cau-sai.md).
-- [Hồ sơ giữa kỳ](.GK-Backup/README.md), gồm Ch1–4, đề cũ, bản trích chữ, kết quả học và công cụ trích nguồn cũ.
-- [Quy tắc làm việc](AGENTS.md).
+Đáp án được đưa khi chữa. Các câu trả lời sai được lưu theo chương để luyện lại.

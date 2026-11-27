@@ -1,0 +1,199 @@
+[
+  {
+    "q": "1",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 Phân trang: trang, khung, bảng trang và thanh ghi"
+  },
+  {
+    "q": "2",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.2–5.3 Phân loại giải pháp đồng bộ"
+  },
+  {
+    "q": "3",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 Đổi địa chỉ vật lý sang số trang luận lý"
+  },
+  {
+    "q": "4",
+    "p": 1,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.1–6.4 Chu trình trong đồ thị và trạng thái an toàn"
+  },
+  {
+    "q": "5",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.2 Nhận diện deadlock từ các quan hệ giữ và yêu cầu tài nguyên"
+  },
+  {
+    "q": "6",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.11 Đọc mã semaphore của bài toán các triết gia ăn tối",
+    "secondary": [
+      "6"
+    ],
+    "note": "Xem hình mã nguồn trong PDF"
+  },
+  {
+    "q": "7",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.5 Kiểm tra các chuỗi an toàn trong thuật toán Banker",
+    "note": "Xem bảng Allocation, Max và Available"
+  },
+  {
+    "q": "8",
+    "p": 2,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.4 Cấp phát phân vùng cố định bằng first-fit"
+  },
+  {
+    "q": "9",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.2 Điều kiện để cài đặt bộ nhớ ảo"
+  },
+  {
+    "q": "10",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.8 Cơ chế cho tiến trình đợi trong monitor"
+  },
+  {
+    "q": "11",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.2 Nhận diện kỹ thuật cài đặt bộ nhớ ảo"
+  },
+  {
+    "q": "12",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.2–5.4 Phân nhóm semaphore, monitor, critical region và cấm ngắt",
+    "note": "Đề in «KHÔNG không»; kiểm yêu cầu trước khi trích để luyện"
+  },
+  {
+    "q": "13",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 Số bit chỉ số khung trang",
+    "note": "Dữ liệu chung ngay trước câu 13–14"
+  },
+  {
+    "q": "14",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 Kích thước bảng phân trang",
+    "note": "Dữ liệu chung ngay trước câu 13–14"
+  },
+  {
+    "q": "15",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 Tính thời gian truy xuất hiệu dụng với TLB"
+  },
+  {
+    "q": "16",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.3 Tiêu chí chọn trang thay thế của LRU"
+  },
+  {
+    "q": "17",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "8",
+    "topic": "8.5 Đặc điểm của giải pháp tập làm việc"
+  },
+  {
+    "q": "18",
+    "p": 3,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.4 Giới hạn của cấm ngắt trên hệ thống đa bộ xử lý"
+  },
+  {
+    "q": "19",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.5 Chức năng của bảng phân trang"
+  },
+  {
+    "q": "20",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.7 Phát hiện deadlock bằng đồ thị wait-for"
+  },
+  {
+    "q": "21",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.7 Loại semaphore, hàng đợi và điều kiện chặn của wait"
+  },
+  {
+    "q": "22",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.3–6.8 Phân biệt ngăn, tránh và phục hồi deadlock"
+  },
+  {
+    "q": "23",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "6",
+    "topic": "6.3 Nhận diện phương pháp phá điều kiện cần của deadlock"
+  },
+  {
+    "q": "24",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "7",
+    "topic": "7.3 Điều kiện kết gán địa chỉ tại thời điểm biên dịch"
+  },
+  {
+    "q": "25",
+    "p": 4,
+    "kind": "TN",
+    "chapter": "5",
+    "topic": "5.2–5.3 Điều kiện của lời giải vùng tranh chấp"
+  },
+  {
+    "q": "1",
+    "p": 5,
+    "kind": "TL",
+    "chapter": "8",
+    "topic": "8.3 Mô phỏng thay trang FIFO và OPT"
+  },
+  {
+    "q": "2",
+    "p": 5,
+    "kind": "TL",
+    "chapter": "7",
+    "topic": "7.5 Vai trò của TLB trong cài đặt bảng phân trang"
+  }
+]
