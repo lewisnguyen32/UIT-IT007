@@ -14,7 +14,7 @@
 
 Số slide tính từ 1 theo thứ tự trình chiếu. [Chỉ mục bản trích](<../Cuối Kỳ/Lý thuyết/pdf/index.md>) đánh dấu slide có hình, bảng, công thức hoặc ít chữ. Với hình, sơ đồ và bố cục công thức, tra PPTX gốc. [Manifest](<../Cuối Kỳ/Lý thuyết/pdf/manifest.json>) lưu SHA-256 và số slide.
 
-Các điểm cần tra lại nằm ngay trong bài. Ví dụ [Ch5.5](../output/chuong-5/5.5-giai-phap-phan-cung.md) ghi rõ W06 slide 56 chỉ giao tự nghiên cứu ba mục. [Ch6.2](../output/chuong-6/6.2-mo-hinh-hoa-he-thong.md) và [Ch6.6](../output/chuong-6/6.6-giai-thuat-yeu-cau-tai-nguyen.md) ghi các điểm lệch giữa chữ, hình và phép tính trong W08 slide 19, 47, 49.
+Các điểm cần tra lại nằm ngay trong bài. Ví dụ [Ch5.5](../output/chuong-5/5.05-giai-phap-phan-cung.md) ghi rõ W06 slide 56 chỉ giao tự nghiên cứu ba mục. [Ch6.2](../output/chuong-6/6.2-mo-hinh-hoa-he-thong.md) và [Ch6.6](../output/chuong-6/6.6-giai-thuat-yeu-cau-tai-nguyen.md) ghi các điểm lệch giữa chữ, hình và phép tính trong W08 slide 19, 47, 49.
 
 ## Bài tập và đề thi
 
