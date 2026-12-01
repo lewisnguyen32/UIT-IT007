@@ -4,6 +4,21 @@
 
 Bấm số trang để mở bản đọc. Số câu theo từng phần in trên đề. Cột lưu ý ghi dữ kiện chung hoặc chỗ cần kiểm trong PDF gốc.
 
+## Phân bố theo mục
+
+Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều mục được đếm một lần ở dòng riêng.
+
+| Mục LMS hoặc nhóm câu | Chủ đề | Trắc nghiệm | % trắc nghiệm | Câu/ý tự luận | % tự luận |
+|---|---|---:|---:|---:|---:|
+| 8.1 | [Tổng quan về bộ nhớ ảo](../../../output/chuong-8/8.1-tong-quan-bo-nho-ao.md) | 2 | 10,0% | 1 | 16,7% |
+| 8.2 | [Cài đặt bộ nhớ ảo — Demand Paging](../../../output/chuong-8/8.2-demand-paging.md) | 4 | 20,0% | 0 | 0,0% |
+| 8.3 | [Các giải thuật thay thế trang](../../../output/chuong-8/8.3-giai-thuat-thay-trang.md) | 8 | 40,0% | 2 | 33,3% |
+| 8.4 | [Vấn đề cấp phát Frames](../../../output/chuong-8/8.4-cap-phat-frames.md) | 1 | 5,0% | 0 | 0,0% |
+| 8.5 | [Vấn đề Thrashing](../../../output/chuong-8/8.5-thrashing.md) | 3 | 15,0% | 3 | 50,0% |
+| 8.1–8.3 | Tổng hợp bộ nhớ ảo, demand paging và thay trang | 1 | 5,0% | 0 | 0,0% |
+| 8.2–8.3 | Demand paging và mục đích thay trang | 1 | 5,0% | 0 | 0,0% |
+| **Tổng Ch8** | | **20** | **100%** | **6** | **100%** |
+
 ## Trắc nghiệm · 20 câu
 
 | Mã đề | Câu | Trang PDF | Mục hoặc chủ đề | Lưu ý |

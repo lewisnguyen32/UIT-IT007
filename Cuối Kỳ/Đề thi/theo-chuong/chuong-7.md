@@ -4,6 +4,20 @@
 
 Bấm số trang để mở bản đọc. Số câu theo từng phần in trên đề. Cột lưu ý ghi dữ kiện chung hoặc chỗ cần kiểm trong PDF gốc.
 
+## Phân bố theo mục
+
+Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều mục được đếm một lần ở dòng riêng.
+
+| Mục LMS hoặc nhóm câu | Chủ đề | Trắc nghiệm | % trắc nghiệm | Câu/ý tự luận | % tự luận |
+|---|---|---:|---:|---:|---:|
+| 7.1 | [Khái niệm cơ sở về bộ nhớ](../../../output/chuong-7/7.1-khai-niem-co-so.md) | 0 | 0,0% | 0 | 0,0% |
+| 7.2 | [Các kiểu địa chỉ nhớ](../../../output/chuong-7/7.2-cac-kieu-dia-chi-nho.md) | 2 | 8,3% | 0 | 0,0% |
+| 7.3 | [Chuyển đổi địa chỉ nhớ](../../../output/chuong-7/7.3-chuyen-doi-dia-chi-nho.md) | 3 | 12,5% | 1 | 11,1% |
+| 7.4 | [Mô hình quản lý bộ nhớ](../../../output/chuong-7/7.4-mo-hinh-quan-ly-bo-nho.md) | 6 | 25,0% | 3 | 33,3% |
+| 7.5 | [Cơ chế phân trang](../../../output/chuong-7/7.5-co-che-phan-trang.md) | 13 | 54,2% | 5 | 55,6% |
+| 7.6 | [Cơ chế hoán vị (swapping)](../../../output/chuong-7/7.6-co-che-hoan-vi.md) | 0 | 0,0% | 0 | 0,0% |
+| **Tổng Ch7** | | **24** | **100%** | **9** | **100%** |
+
 ## Trắc nghiệm · 24 câu
 
 | Mã đề | Câu | Trang PDF | Mục hoặc chủ đề | Lưu ý |

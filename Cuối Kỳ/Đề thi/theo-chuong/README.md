@@ -2,27 +2,31 @@
 
 Chọn chương rồi lọc mục hoặc từ khóa. Mỗi dòng dẫn tới đúng đề, số câu và trang PDF. [PDF gốc](../README.md) · [Cache theo trang](../cache/README.md)
 
-| Chương | Trắc nghiệm | Câu hoặc ý ở phần tự luận |
-|---|---:|---:|
-| [Ch5 · Đồng bộ tiến trình](chuong-5.md) | 33 | 4 |
-| [Ch6 · Deadlock](chuong-6.md) | 23 | 4 |
-| [Ch7 · Quản lý bộ nhớ](chuong-7.md) | 24 | 9 |
-| [Ch8 · Bộ nhớ ảo](chuong-8.md) | 20 | 6 |
-| [Ch9 · Linux và Windows](chuong-9.md) | 5 | 0 |
-| **Tổng** | **105** | **23** |
+## Số câu và tỷ trọng theo chương
 
-## Đề đã rà
+| Chương | Trắc nghiệm | % trắc nghiệm | Câu/ý tự luận | % tự luận | Đề có câu |
+|---|---:|---:|---:|---:|---:|
+| [Ch5 · Đồng bộ tiến trình](chuong-5.md) | 33 | 31,4% | 4 | 17,4% | 5/5 |
+| [Ch6 · Deadlock](chuong-6.md) | 23 | 21,9% | 4 | 17,4% | 5/5 |
+| [Ch7 · Quản lý bộ nhớ](chuong-7.md) | 24 | 22,9% | 9 | 39,1% | 5/5 |
+| [Ch8 · Bộ nhớ ảo](chuong-8.md) | 20 | 19,0% | 6 | 26,1% | 5/5 |
+| [Ch9 · Linux và Windows](chuong-9.md) | 5 | 4,8% | 0 | 0,0% | 3/5 |
+| **Tổng** | **105** | **100%** | **23** | **100%** | **5 đề** |
 
-| Mã đề | Số trang PDF | Trắc nghiệm | Câu hoặc ý ở phần tự luận | Cache |
-|---|---:|---:|---:|---|
-| CK-2223-1 | 6 | 25 | 2 | [Chữ theo trang](../cache/CK-2223-1.md) |
-| CK-2223-2 | 5 | 20 | 2 | [Ảnh theo trang](../cache/CK-2223-2.md) |
-| CK-2324-1 | 6 | 25 | 3 | [Chữ theo trang](../cache/CK-2324-1.md) |
-| CK-2324-2 | 6 | 15 | 8 | [Chữ theo trang](../cache/CK-2324-2.md) |
-| CK-2425-1 | 5 | 20 | 8 | [Chữ theo trang](../cache/CK-2425-1.md) |
+Tỷ trọng tính theo số câu trắc nghiệm trên 105 và số câu hoặc ý ở phần tự luận trên 23. Số liệu làm tròn đến một chữ số thập phân và chỉ phản ánh tần suất trong 5 đề đã rà. Tỷ trọng điểm và cấu trúc kỳ thi sắp tới có thể khác. Bấm tên chương để xem tỷ trọng từng mục LMS và tra câu gốc.
 
-Các đề đã rà có câu chọn phát biểu đúng hoặc sai, nhận diện khái niệm, đọc mã và tính từ bảng hoặc chuỗi tham chiếu. Một số câu dùng chung dữ kiện. Số liệu trên chỉ mô tả năm PDF hiện có.
+## Phân bố theo từng đề
 
-Mỗi câu được tính ở một chương chính. Ý tự luận được tách khi cùng câu in có các ý thuộc nhiều chương. Các ý Đúng/Sai thuộc phần Tự luận vẫn được ghi theo phần in trên đề.
+Mỗi ô ghi **số câu trắc nghiệm / số câu hoặc ý tự luận**.
+
+| Mã đề và cache | Trang PDF | Ch5 | Ch6 | Ch7 | Ch8 | Ch9 | Tổng |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| [CK-2223-1](../cache/CK-2223-1.md) | 6 | 7 / 0 | 6 / 0 | 8 / 1 | 4 / 1 | 0 / 0 | **25 / 2** |
+| [CK-2223-2](../cache/CK-2223-2.md) | 5 | 7 / 0 | 5 / 0 | 3 / 2 | 5 / 0 | 0 / 0 | **20 / 2** |
+| [CK-2324-1](../cache/CK-2324-1.md) | 6 | 8 / 0 | 5 / 1 | 5 / 2 | 5 / 0 | 2 / 0 | **25 / 3** |
+| [CK-2324-2](../cache/CK-2324-2.md) | 6 | 5 / 2 | 3 / 2 | 3 / 2 | 3 / 2 | 1 / 0 | **15 / 8** |
+| [CK-2425-1](../cache/CK-2425-1.md) | 5 | 6 / 2 | 4 / 1 | 5 / 2 | 3 / 3 | 2 / 0 | **20 / 8** |
+
+Mỗi câu tính ở một chương chính. Các câu giao nhiều mục trong chương có dòng riêng. Ý tự luận được tách khi các ý trong cùng câu in thuộc nhiều chương. Các ý Đúng/Sai tính vào phần in trên đề.
 
 Khi luyện, mở trang từ chỉ mục. Đối chiếu PDF gốc nếu câu có hình, bảng, công thức hoặc ghi chú cần kiểm. CK-2223-2 dùng ảnh từng trang. Bản trích và mã băm nằm trong [cache](../cache/README.md).

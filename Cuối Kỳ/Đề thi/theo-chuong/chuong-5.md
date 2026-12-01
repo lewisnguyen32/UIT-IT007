@@ -4,6 +4,37 @@
 
 Bấm số trang để mở bản đọc. Số câu theo từng phần in trên đề. Cột lưu ý ghi dữ kiện chung hoặc chỗ cần kiểm trong PDF gốc.
 
+## Phân bố theo mục
+
+Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều mục được đếm một lần ở dòng riêng.
+
+| Phần trên LMS | Trắc nghiệm | % trắc nghiệm | Câu/ý tự luận | % tự luận |
+|---|---:|---:|---:|---:|
+| 01 · Vấn đề tranh chấp | 16 | 48,5% | 2 | 50,0% |
+| 02 · Các công cụ đồng bộ | 9 | 27,3% | 2 | 50,0% |
+| 03 · Các bài toán đồng bộ kinh điển | 7 | 21,2% | 0 | 0,0% |
+| Chưa có mục LMS riêng · Critical Region | 1 | 3,0% | 0 | 0,0% |
+
+| Mục LMS hoặc nhóm câu | Chủ đề | Trắc nghiệm | % trắc nghiệm | Câu/ý tự luận | % tự luận |
+|---|---|---:|---:|---:|---:|
+| 5.1 | [Race Condition](../../../output/chuong-5/5.01-race-condition.md) | 1 | 3,0% | 0 | 0,0% |
+| 5.2–5.3 | [Vấn đề vùng tranh chấp](../../../output/chuong-5/5.02-5.03-vung-tranh-chap.md) | 6 | 18,2% | 0 | 0,0% |
+| 5.4 | [Các giải pháp dựa trên ngắt (giải pháp phần mềm)](../../../output/chuong-5/5.04-giai-phap-phan-mem.md) | 3 | 9,1% | 2 | 50,0% |
+| 5.5 | [Các giải pháp phần cứng](../../../output/chuong-5/5.05-giai-phap-phan-cung.md) | 3 | 9,1% | 0 | 0,0% |
+| 5.6 | [Mutex Locks](../../../output/chuong-5/5.06-mutex-locks.md) | 0 | 0,0% | 0 | 0,0% |
+| 5.7 | Semaphore tổng quát ([bài 5.7.1–5.7.2](../../../output/chuong-5/5.07.1-5.07.2-semaphores.md)) | 5 | 15,2% | 0 | 0,0% |
+| 5.7.3–5.7.4 | [Ứng dụng của semaphores](../../../output/chuong-5/5.07.3-5.07.4-ung-dung-semaphores.md) | 0 | 0,0% | 1 | 25,0% |
+| 5.8 | [Monitors](../../../output/chuong-5/5.08-monitors.md) | 3 | 9,1% | 0 | 0,0% |
+| 5.A | [Liveness](../../../output/chuong-5/5.A-liveness.md) | 0 | 0,0% | 1 | 25,0% |
+| 5.9 | [Bài toán Bounded Buffer](../../../output/chuong-5/5.09-bounded-buffer.md) | 2 | 6,1% | 0 | 0,0% |
+| 5.10 | [Bài toán Readers - Writers](../../../output/chuong-5/5.10-readers-writers.md) | 2 | 6,1% | 0 | 0,0% |
+| 5.11 | [Bài toán Dining Philosophers](../../../output/chuong-5/5.11-dining-philosophers.md) | 3 | 9,1% | 0 | 0,0% |
+| 5.2–5.4 | Phân loại giải pháp đồng bộ | 2 | 6,1% | 0 | 0,0% |
+| 5.4–5.5 | Peterson và hỗ trợ phần cứng | 1 | 3,0% | 0 | 0,0% |
+| 5.6–5.7 | So sánh mutex và semaphore | 1 | 3,0% | 0 | 0,0% |
+| Critical Region | Câu lệnh vùng tranh chấp có điều kiện, chưa có mục LMS riêng | 1 | 3,0% | 0 | 0,0% |
+| **Tổng Ch5** | | **33** | **100%** | **4** | **100%** |
+
 ## Trắc nghiệm · 33 câu
 
 | Mã đề | Câu | Trang PDF | Mục hoặc chủ đề | Lưu ý |

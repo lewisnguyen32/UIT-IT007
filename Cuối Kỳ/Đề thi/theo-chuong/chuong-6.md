@@ -4,6 +4,28 @@
 
 Bấm số trang để mở bản đọc. Số câu theo từng phần in trên đề. Cột lưu ý ghi dữ kiện chung hoặc chỗ cần kiểm trong PDF gốc.
 
+## Phân bố theo mục
+
+Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều mục được đếm một lần ở dòng riêng.
+
+| Mục LMS hoặc nhóm câu | Chủ đề | Trắc nghiệm | % trắc nghiệm | Câu/ý tự luận | % tự luận |
+|---|---|---:|---:|---:|---:|
+| 6.1 | [Vấn đề deadlock](../../../output/chuong-6/6.1-van-de-deadlock.md) | 2 | 8,7% | 0 | 0,0% |
+| 6.2 | [Mô hình hóa hệ thống](../../../output/chuong-6/6.2-mo-hinh-hoa-he-thong.md) | 4 | 17,4% | 0 | 0,0% |
+| 6.3 | [Ngăn deadlock](../../../output/chuong-6/6.3-ngan-deadlock.md) | 1 | 4,3% | 0 | 0,0% |
+| 6.4 | [Tránh deadlock](../../../output/chuong-6/6.4-tranh-deadlock.md) | 1 | 4,3% | 1 | 25,0% |
+| 6.5 | [Tránh deadlock - Giải thuật Banker](../../../output/chuong-6/6.5-giai-thuat-banker.md) | 4 | 17,4% | 0 | 0,0% |
+| 6.6 | [Tránh deadlock - Giải thuật yêu cầu tài nguyên](../../../output/chuong-6/6.6-giai-thuat-yeu-cau-tai-nguyen.md) | 1 | 4,3% | 1 | 25,0% |
+| 6.7 | [Phát hiện deadlock](../../../output/chuong-6/6.7-phat-hien-deadlock.md) | 3 | 13,0% | 1 | 25,0% |
+| 6.8 | [Phục hồi deadlock](../../../output/chuong-6/6.8-phuc-hoi-deadlock.md) | 1 | 4,3% | 0 | 0,0% |
+| 6.1–6.4 | Điều kiện deadlock, chu trình hoặc trạng thái an toàn | 2 | 8,7% | 0 | 0,0% |
+| 6.2, 6.7 | Mô hình cấp phát và phát hiện deadlock | 1 | 4,3% | 0 | 0,0% |
+| 6.3–6.4 | So sánh ngăn và tránh deadlock | 0 | 0,0% | 1 | 25,0% |
+| 6.3–6.7 | So sánh ngăn, tránh và phát hiện deadlock | 1 | 4,3% | 0 | 0,0% |
+| 6.3–6.8 | So sánh ngăn, tránh và phục hồi deadlock | 1 | 4,3% | 0 | 0,0% |
+| 6.5/6.7 | Đọc bảng cấp phát để xét deadlock | 1 | 4,3% | 0 | 0,0% |
+| **Tổng Ch6** | | **23** | **100%** | **4** | **100%** |
+
 ## Trắc nghiệm · 23 câu
 
 | Mã đề | Câu | Trang PDF | Mục hoặc chủ đề | Lưu ý |

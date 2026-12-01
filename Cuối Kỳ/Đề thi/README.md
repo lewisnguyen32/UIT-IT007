@@ -2,7 +2,7 @@
 
 Bỏ đề PDF, ảnh đề và đáp án đi kèm nếu có vào thư mục này. Có thể giữ thư mục con theo năm hoặc học kỳ.
 
-**[Tra câu theo chương](theo-chuong/README.md)** để tìm mã đề, trang và số câu. [Bản chữ đã lưu theo trang](cache/) dùng để tra lại nhanh. [Manifest](cache/manifest.json) ghi nguồn và SHA-256.
+**[Số câu và tỷ trọng theo chương](theo-chuong/README.md)** để xem phân bố theo từng đề, từng mục LMS và tra mã đề, trang, số câu. [Cache theo trang](cache/) dùng để tra lại nhanh. [Manifest](cache/manifest.json) ghi nguồn và SHA-256.
 
 ## Bài tập trong slide
 
