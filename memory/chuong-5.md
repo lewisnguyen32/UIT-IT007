@@ -15,3 +15,7 @@
    - B. X dùng busy waiting, Y dùng sleep and wakeup.
    - C. Cả X và Y dùng busy waiting.
    - D. Cả X và Y dùng sleep and wakeup.
+
+## 5.4.1 — Giải pháp phần mềm 1
+
+- Đã giải thích chứng minh `mutual exclusion` cho giải pháp dùng `turn` từ ảnh LMS, đối chiếu [bài 5.4](../output/chuong-5/5.04-giai-phap-phan-mem.md), W06 slide 33–34. Ảnh chưa xác nhận cụm từ LMS chấp nhận ở hai ô đỏ.
