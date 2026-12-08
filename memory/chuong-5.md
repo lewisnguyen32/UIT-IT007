@@ -16,6 +16,14 @@
    - C. Cả X và Y dùng busy waiting.
    - D. Cả X và Y dùng sleep and wakeup.
 
+## 5.2 — Xác định vùng tranh chấp
+
+- Đã giải thích ví dụ `processA` và `processB` trong ảnh LMS, gồm phạm vi cả khối `if/else` và các dòng trực tiếp truy cập biến dùng chung. Căn cứ W06 slide 18–19. Chưa có kết quả chấm của LMS.
+
 ## 5.4.1 — Giải pháp phần mềm 1
 
 - Đã giải thích chứng minh `mutual exclusion` cho giải pháp dùng `turn` từ ảnh LMS, đối chiếu [bài 5.4](../output/chuong-5/5.04-giai-phap-phan-mem.md), W06 slide 33–34. Ảnh chưa xác nhận cụm từ LMS chấp nhận ở hai ô đỏ.
+
+## 5.6 — Mutex locks
+
+- Đã giải thích bốn bước khai báo, khởi tạo, lấy và nhả mutex POSIX từ ảnh LMS. Liên hệ `acquire`/`release` trong mã giả W06 slide 58–59. [Nguồn bổ sung về hàm Pthreads](https://docs.oracle.com/cd/E37838_01/html/E61057/sync-110.html).
