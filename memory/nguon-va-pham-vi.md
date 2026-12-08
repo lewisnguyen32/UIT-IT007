@@ -14,7 +14,9 @@
 
 Số slide tính từ 1 theo thứ tự trình chiếu. [Chỉ mục bản trích](<../Cuối Kỳ/Lý thuyết/pdf/index.md>) đánh dấu slide có hình, bảng, công thức hoặc ít chữ. Với hình, sơ đồ và bố cục công thức, tra PPTX gốc. [Manifest](<../Cuối Kỳ/Lý thuyết/pdf/manifest.json>) lưu SHA-256 và số slide.
 
-Các điểm cần tra lại nằm ngay trong bài. Ví dụ [Ch5.5](../output/chuong-5/5.05-giai-phap-phan-cung.md) ghi rõ W06 slide 56 chỉ giao tự nghiên cứu ba mục. [Ch6.2](../output/chuong-6/6.2-mo-hinh-hoa-he-thong.md) và [Ch6.6](../output/chuong-6/6.6-giai-thuat-yeu-cau-tai-nguyen.md) ghi các điểm lệch giữa chữ, hình và phép tính trong W08 slide 19, 47, 49.
+Phạm vi [Ch5.4](../output/chuong-5/5.04-giai-phap-phan-mem.md) theo xác nhận của bạn chỉ gồm Giải pháp 1 dùng `turn` với thao tác đọc/ghi đơn nguyên (W06 slide 31–36) và Peterson (W06 slide 41–51). Phạm vi [Ch5.5](../output/chuong-5/5.05-giai-phap-phan-cung.md) chỉ gồm phần giới thiệu memory barrier (W06 slide 52–55).
+
+Các điểm cần tra lại nằm ngay trong bài. [Ch6.2](../output/chuong-6/6.2-mo-hinh-hoa-he-thong.md) và [Ch6.6](../output/chuong-6/6.6-giai-thuat-yeu-cau-tai-nguyen.md) ghi các điểm lệch giữa chữ, hình và phép tính trong W08 slide 19, 47, 49.
 
 ## Bài tập và đề thi
 

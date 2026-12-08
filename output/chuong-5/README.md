@@ -10,8 +10,8 @@ Nguồn [W06, 67 slide](<../../Cuối Kỳ/Lý thuyết/pdf/W06.md>) và [W07, 7
 |---|---|---|
 | 5.1 | [Race Condition](5.01-race-condition.md) | W06 slide 4–16 |
 | 5.2–5.3 | [Vấn đề vùng tranh chấp](5.02-5.03-vung-tranh-chap.md) | W06 slide 17–28 |
-| 5.4 | [Các giải pháp dựa trên ngắt (giải pháp phần mềm)](5.04-giai-phap-phan-mem.md) | W06 slide 29–51 |
-| 5.5 | [Các giải pháp phần cứng](5.05-giai-phap-phan-cung.md) | W06 slide 52–56 |
+| 5.4 | [Giải pháp phần mềm 1 và Peterson](5.04-giai-phap-phan-mem.md) | W06 slide 31–36, 41–51 |
+| 5.5 | [Các giải pháp phần cứng — Giới thiệu memory barrier](5.05-giai-phap-phan-cung.md) | W06 slide 52–55 |
 
 ## Phần 02 — Các công cụ đồng bộ từ hệ điều hành
 
@@ -34,5 +34,3 @@ Nguồn [W06, 67 slide](<../../Cuối Kỳ/Lý thuyết/pdf/W06.md>) và [W07, 7
 | 5.9 | [Bài toán Bounded Buffer](5.09-bounded-buffer.md) | W07 slide 44–53, mục 5.10 trong PPTX |
 | 5.10 | [Bài toán Readers - Writers](5.10-readers-writers.md) | W07 slide 54–60, mục 5.11 trong PPTX |
 | 5.11 | [Bài toán Dining Philosophers](5.11-dining-philosophers.md) | W07 slide 61–70, mục 5.12 trong PPTX |
-
-W06 slide 56 chỉ giao tự nghiên cứu `test_and_set`, `compare_and_swap` và biến đơn nguyên. Bài 5.5 ghi nhận các tên và chỗ liên hệ trong W06, còn chi tiết thực hiện chờ nguồn bổ sung.
