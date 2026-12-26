@@ -1,6 +1,6 @@
 # Chương 9 — Hệ điều hành Linux và Windows
 
-Chương 9 thuộc phạm vi cuối kỳ. Hiện có [ảnh mục lục LMS](../../memory/anh-cau-truc/chuong-9.png) và chưa có PPTX. Sáu tệp dưới đây được để trống để bổ sung nội dung khi có nguồn.
+Chương 9 nằm ngoài phạm vi thi cuối kỳ theo xác nhận ngày 18/12/2026. Hiện có [ảnh mục lục LMS](../../memory/anh-cau-truc/chuong-9.png) và chưa có PPTX. Sáu tệp dưới đây là mục lục dự phòng để tra cứu khi cần.
 
 | Mục LMS | Tệp chờ soạn |
 |---|---|

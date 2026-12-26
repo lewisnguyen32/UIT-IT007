@@ -1,6 +1,6 @@
 # Nguồn và phạm vi ôn cuối kỳ
 
-**Phạm vi cuối kỳ: Chương 5 đến Chương 9**, theo xác nhận của người dùng ngày 27/11/2026. [Mục lục ôn](../output/THU_TU_HOC_HDH.md) dùng số mục trong 7 ảnh LMS ở [memory/anh-cau-truc](anh-cau-truc/). Ch9 hiện có ảnh mục lục và chờ PPTX.
+**Phạm vi cuối kỳ: Chương 5 đến Chương 8**, theo cập nhật của người dùng ngày 18/12/2026. Chương 9 có mục lục LMS và nằm ngoài phạm vi thi. [Mục lục ôn](../output/THU_TU_HOC_HDH.md) dùng số mục trong các ảnh LMS ở [memory/anh-cau-truc](anh-cau-truc/).
 
 ## Lý thuyết
 
