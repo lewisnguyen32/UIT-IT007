@@ -27,5 +27,10 @@ Có thể dùng PDF để tham khảo dạng trắc nghiệm hoặc trích trự
 | CK-2223-1 | 2022–2023 | [CK1](<%5BBHTCNPM%5D HDH 2022-2023 CK1.pdf>) | [Cache](cache/CK-2223-1.md) |
 | CK-2223-2 | 2022–2023 | [CK2](<%5BBHTCNPM%5D HDH 2022-2023 CK2.pdf>) | [Cache](cache/CK-2223-2.md) |
 | CK-2324-1 | 2023–2024 | [CK1](<%5BBHTCNPM%5D HDH 2023-2024 CK1.pdf>) | [Cache](cache/CK-2324-1.md) |
+| CK-2324-1B | 2023–2024 | Chưa có PDF | [Câu khác với CK-2324-1](cache/CK-2324-1B.md) |
 | CK-2324-2 | 2023–2024 | [CK2](<%5BBHTCNPM%5D HDH 2023-2024 CK2.pdf>) | [Cache](cache/CK-2324-2.md) |
+| CK-2324-2B | 2023–2024 | Chưa có PDF | [Câu khác với CK-2324-2](cache/CK-2324-2B.md) |
 | CK-2425-1 | 2024–2025 | [CK1](<%5BBHTCNPM%5D HDH 2024-2025 CK1.pdf>) | [Cache](cache/CK-2425-1.md) |
+| CK-2425-1B | 2024–2025 | Chưa có PDF | [Câu khác với CK-2425-1](cache/CK-2425-1B.md) |
+| CK-2425-2 | 2024–2025 | Chưa có PDF | [Câu 26–28 chép từ ảnh](cache/CK-2425-2.md) |
+| CK-2526-1 | 2025–2026 | Chưa có PDF | [Phần tự luận chép từ ảnh](cache/CK-2526-1.md) |

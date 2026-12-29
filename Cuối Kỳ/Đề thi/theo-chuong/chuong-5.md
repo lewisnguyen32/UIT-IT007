@@ -81,3 +81,11 @@ Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều 
 | CK-2425-1 | 2a | [4](../cache/CK-2425-1.md#trang-4) | 5.A · Thuật ngữ về khả năng tiếp tục thực thi | Trả lời ngắn, tối đa hai từ theo đề. |
 | CK-2324-2 | 1d | [4](../cache/CK-2324-2.md#trang-4) | 5.4 · Giải pháp đồng bộ dựa trên ngắt | Đúng/Sai, đề in ở phần Tự luận. Hướng dẫn ở trang 3. |
 | CK-2324-2 | 3 (lần 2) | [4](../cache/CK-2324-2.md#trang-4)–[5](../cache/CK-2324-2.md#trang-5) | 5.7.3–5.7.4 · Dùng semaphore để ép thứ tự thực thi hai tiểu trình | Đề in hai câu cùng số 3; đây là câu thứ hai, mã và yêu cầu tiếp sang trang 5. |
+
+## Câu từ đề chưa đủ · chưa tính vào tỷ trọng
+
+CK-2425-2 (HK2 2024–2025) mới có câu 26–28, chép từ ảnh.
+
+| Mã đề | Câu | Bản chép | Mục hoặc chủ đề | Lưu ý |
+|---|---|---|---|---|
+| CK-2425-2 | 26 | [Câu 26](../cache/CK-2425-2.md#câu-26) | 5.7.3 · Dùng semaphore để ép thứ tự thực thi hai tiến trình | Điền bốn chỗ trống. Đề không nêu giá trị khởi tạo của S. |

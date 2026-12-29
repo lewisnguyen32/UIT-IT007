@@ -30,3 +30,13 @@ Mỗi ô ghi **số câu trắc nghiệm / số câu hoặc ý tự luận**.
 Mỗi câu tính ở một chương chính. Các câu giao nhiều mục trong chương có dòng riêng. Ý tự luận được tách khi các ý trong cùng câu in thuộc nhiều chương. Các ý Đúng/Sai tính vào phần in trên đề.
 
 Khi luyện, mở trang từ chỉ mục. Đối chiếu PDF gốc nếu câu có hình, bảng, công thức hoặc ghi chú cần kiểm. CK-2223-2 dùng ảnh từng trang. Bản trích và mã băm nằm trong [cache](../cache/README.md).
+
+**Đề chưa đủ,** mới có phần tự luận chép từ ảnh:
+
+- [CK-2324-1B](../cache/CK-2324-1B.md) (bản khác của HK1 2023–2024): Ch6 câu 1; Ch7 câu 3. Câu 2 đã có trong CK-2324-1.
+- [CK-2324-2B](../cache/CK-2324-2B.md) (bản khác của HK2 2023–2024): Ch7 câu 3. Các câu còn lại đã có trong CK-2324-2.
+- [CK-2425-1B](../cache/CK-2425-1B.md) (bản khác của HK1 2024–2025): Ch7 câu 2c. Các câu còn lại đã có trong CK-2425-1.
+- [CK-2425-2](../cache/CK-2425-2.md) (HK2 2024–2025): Ch5 câu 26; Ch7 câu 27, 28a; Ch8 câu 28b–c.
+- [CK-2526-1](../cache/CK-2526-1.md) (HK1 2025–2026): Ch6 câu 1a, 2; Ch7 câu 1b; Ch8 câu 1c.
+
+Các câu này nằm ở bảng riêng trong từng chương và **chưa tính** vào số liệu trên.

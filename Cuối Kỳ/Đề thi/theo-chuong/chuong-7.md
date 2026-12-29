@@ -60,3 +60,16 @@ Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều 
 | CK-2223-2 | 1 | [4](../cache/CK-2223-2.md#trang-4) | 7.4 · Cấp phát phân vùng cố định bằng first-fit và best-fit | — |
 | CK-2223-2 | 2 | [4](../cache/CK-2223-2.md#trang-4) | 7.5 · Dựng bảng phân trang từ địa chỉ luận lý và vật lý | — |
 | CK-2223-1 | 2 | [5](../cache/CK-2223-1.md#trang-5) | 7.5 · Vai trò của TLB trong cài đặt bảng phân trang | — |
+
+## Câu từ đề chưa đủ · chưa tính vào tỷ trọng
+
+CK-2425-2 (HK2 2024–2025) và CK-2526-1 (HK1 2025–2026) mới có phần tự luận, chép từ ảnh. CK-2324-1B, CK-2324-2B và CK-2425-1B là bản khác của đề HK1 2023–2024, HK2 2023–2024 và HK1 2024–2025, chỉ ghi câu không có trong PDF.
+
+| Mã đề | Câu | Bản chép | Mục hoặc chủ đề | Lưu ý |
+|---|---|---|---|---|
+| CK-2526-1 | 1b | [Câu 1](../cache/CK-2526-1.md#tự-luận-câu-1) | 7.4 · Nhận diện cơ chế quản lý bộ nhớ từ đặc điểm | Trả lời ngắn bằng tiếng Anh, tối đa hai từ theo đề. |
+| CK-2324-1B | 3 | [Câu 3](../cache/CK-2324-1B.md#câu-3) | 7.5 · Phân mảnh ngoại trong cơ chế phân trang | 0.5đ. Giải thích. |
+| CK-2324-2B | 3 | [Câu 3](../cache/CK-2324-2B.md#câu-3) | 7.3 · Dynamic linking và lý do tiết kiệm bộ nhớ, đĩa | 1đ. Giải thích. |
+| CK-2425-1B | 2c | [Câu 2c](../cache/CK-2425-1B.md#câu-2c) | 7.2 · Nhận diện kiểu địa chỉ nhớ từ định nghĩa | Trả lời ngắn bằng tiếng Anh, tối đa hai từ theo đề. |
+| CK-2425-2 | 27 | [Câu 27](../cache/CK-2425-2.md#câu-27) | 7.4 · Phân vùng cố định: chọn vùng bằng next-fit và worst-fit | Hai ý a–b. Có vị trí con trỏ. |
+| CK-2425-2 | 28a | [Câu 28](../cache/CK-2425-2.md#câu-28) | 7.5 · Đổi địa chỉ thành chuỗi số trang | Trang 1000 byte, chung dữ kiện với 28b–c ở Ch8. |

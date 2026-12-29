@@ -54,3 +54,12 @@ Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều 
 | CK-2324-2 | 1a | [3](../cache/CK-2324-2.md#trang-3) | 8.5 · Thrashing và locality | Đúng/Sai, đề in ở phần Tự luận. |
 | CK-2324-2 | 2a | [4](../cache/CK-2324-2.md#trang-4) | 8.1 · Thuật ngữ về bộ nhớ ảo | Trả lời ngắn bằng tiếng Anh, tối đa hai từ theo đề. |
 | CK-2223-1 | 1 | [5](../cache/CK-2223-1.md#trang-5) | 8.3 · Mô phỏng thay trang FIFO và OPT | — |
+
+## Câu từ đề chưa đủ · chưa tính vào tỷ trọng
+
+CK-2425-2 (HK2 2024–2025) và CK-2526-1 (HK1 2025–2026) mới có phần tự luận, chép từ ảnh.
+
+| Mã đề | Câu | Bản chép | Mục hoặc chủ đề | Lưu ý |
+|---|---|---|---|---|
+| CK-2526-1 | 1c | [Câu 1](../cache/CK-2526-1.md#tự-luận-câu-1) | 8.2 · Tên gọi trang được chọn khi hết khung trống | Trả lời ngắn bằng tiếng Anh, tối đa hai từ theo đề. |
+| CK-2425-2 | 28b–c | [Câu 28](../cache/CK-2425-2.md#câu-28) | 8.3 · Trang hy sinh theo LRU và số lỗi trang theo OPT | Cần làm ý 28a ở Ch7 trước để có chuỗi trang. |

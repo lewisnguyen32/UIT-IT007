@@ -63,6 +63,16 @@ Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều 
 | CK-2324-2 | 2b | [4](../cache/CK-2324-2.md#trang-4) | 6.7 · Loại đồ thị dùng để phát hiện deadlock | Trả lời ngắn bằng tiếng Anh, tối đa hai từ theo đề. |
 | CK-2324-1 | 1 | [4](../cache/CK-2324-1.md#trang-4) | 6.6 · Banker: kiểm một yêu cầu tài nguyên | Dùng bảng Allocation, Max và Available. |
 
+## Câu từ đề chưa đủ · chưa tính vào tỷ trọng
+
+CK-2526-1 (HK1 2025–2026) mới có phần tự luận, chép từ ảnh. CK-2324-1B là bản khác của đề HK1 2023–2024, chỉ ghi câu không có trong PDF.
+
+| Mã đề | Câu | Bản chép | Mục hoặc chủ đề | Lưu ý |
+|---|---|---|---|---|
+| CK-2324-1B | 1 | [Câu 1](../cache/CK-2324-1B.md#câu-1) | 6.6 · Banker: kiểm một yêu cầu tài nguyên | 1đ. Cùng dạng CK-2324-1 câu 1, khác số liệu. |
+| CK-2526-1 | 1a | [Câu 1](../cache/CK-2526-1.md#tự-luận-câu-1) | 6.2 · Loại đồ thị mô hình hóa việc sử dụng tài nguyên | Trả lời ngắn bằng tiếng Anh, tối đa hai từ theo đề. |
+| CK-2526-1 | 2 | [Câu 2](../cache/CK-2526-1.md#tự-luận-câu-2) | 6.6 · Banker: kiểm một yêu cầu tài nguyên | 1.5đ. Dùng bảng Allocation, Max và Available. |
+
 ## Câu liên quan từ chương khác
 
 Câu liên môn được tính ở chương chính.

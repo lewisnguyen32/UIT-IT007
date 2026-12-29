@@ -20,7 +20,7 @@ Các điểm cần tra lại nằm ngay trong bài. [Ch6.2](../output/chuong-6/6
 
 ## Bài tập và đề thi
 
-[Chỉ mục bài tập trong slide và đề thi](<../Cuối Kỳ/Đề thi/README.md>) ghi vị trí bài tập và tên 5 PDF đã có. [Chỉ mục câu theo chương](<../Cuối Kỳ/Đề thi/theo-chuong/README.md>) dẫn mã đề, trang PDF tính từ 1 và số câu. Bản chữ đề và manifest lưu trong [cache](<../Cuối Kỳ/Đề thi/cache/>). Tra bản chữ một trang khi cần, đối chiếu hình, bảng, công thức và OCR với PDF gốc.
+[Chỉ mục bài tập trong slide và đề thi](<../Cuối Kỳ/Đề thi/README.md>) ghi vị trí bài tập và tên 5 PDF đã có. [Chỉ mục câu theo chương](<../Cuối Kỳ/Đề thi/theo-chuong/README.md>) dẫn mã đề, trang PDF tính từ 1 và số câu. Bản chữ đề và manifest lưu trong [cache](<../Cuối Kỳ/Đề thi/cache/>). Tra bản chữ một trang khi cần, đối chiếu hình, bảng, công thức và OCR với PDF gốc. Đề HK2 2024–2025 (CK-2425-2) và HK1 2025–2026 (CK-2526-1) mới có phần tự luận chép từ ảnh, chưa có PDF.
 
 [Tự luận ôn tập W06–W10 thầy gửi](<../Cuối Kỳ/Đề thi/tu-luan-on-tap-W06-10.md>) (mã TL-W06-10, nhận ngày 29/12/2026) gồm 25 câu Ch5–8 có gợi ý giải. Bài soạn 5.4, 5.5, 5.7, 7.5 và 8.3 đã bổ sung các ý mà bài ôn này hỏi thêm.
 

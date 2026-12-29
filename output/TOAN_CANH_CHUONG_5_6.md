@@ -8,9 +8,10 @@ Sơ đồ cấp bậc để biết mỗi khái niệm nằm ở đâu và nên d
 |---|---|
 | ★ | **Trọng tâm.** Có trong ít nhất 3 đề cũ, hoặc 2 đề cũ và bài ôn của thầy, hoặc từng là câu tự luận từ 1 điểm và còn được hỏi ở một nguồn khác. |
 | Không dấu | Cần biết. Có trong đề cũ hoặc bài ôn của thầy nhưng ít hơn. |
-| `*` | Đọc thêm. Có trong slide, nhưng chưa thấy câu nào hỏi tới trong 5 đề cũ và bài ôn của thầy, hoặc bạn đã nói không học. |
-| `[n đề]` | Số đề có hỏi, trên 5 đề cuối kỳ 2022–2025. |
+| `*` | Đọc thêm. Có trong slide, nhưng chưa thấy câu nào hỏi tới trong các đề cũ và bài ôn của thầy, hoặc bạn đã nói không học. |
+| `[n đề]` | Số đề có hỏi, trên 7 đề cuối kỳ 2022–2026. Đề HK2 2024–2025 và HK1 2025–2026 mới có phần tự luận. |
 | `[thầy]` | Có trong [25 câu tự luận thầy gửi](<../Cuối Kỳ/Đề thi/tu-luan-on-tap-W06-10.md>). |
+| `[TỰ LUẬN 232, 242]` | Từng được hỏi trực tiếp ở **phần tự luận** của các đề đó. Hai số đầu là năm bắt đầu, số cuối là học kỳ: `232` là HK2 2023–2024, ứng với mã đề CK-2324-2. Ý không có nhãn này chưa gặp ở phần tự luận của các đề đang có. |
 
 Dấu `*` dựa trên đề cũ, **không phải lời hứa là đề mới sẽ không hỏi**.
 
@@ -38,15 +39,15 @@ CHƯƠNG 5: ĐỒNG BỘ TIẾN TRÌNH
 │   │   ├── Mutual exclusion: mỗi lúc một tiến trình trong CS
 │   │   ├── Progress: người ở ngoài CS không cản người muốn vào
 │   │   └── Bounded waiting: chờ có giới hạn, không bị đói
-│   └── Phân loại giải pháp                             [4 đề] ★
+│   └── Phân loại giải pháp                             [4 đề] ★ [TỰ LUẬN 232, 241]
 │       ├── Theo phần cứng: phần mềm / phần cứng
 │       └── Theo HĐH: busy waiting / sleep & wakeup
 │
 ├── 5.4 Giải pháp phần mềm
-│   ├── Cấm ngắt: chỉ tác dụng trên CPU đó              [2 đề]
+│   ├── Cấm ngắt: chỉ tác dụng trên CPU đó              [2 đề] [TỰ LUẬN 232]
 │   ├── Giải pháp 1: biến turn *
 │   ├── Giải pháp 2: mảng flag, có thể deadlock         [thầy]
-│   └── Peterson: flag + turn, đạt cả ba yêu cầu        [4 đề, thầy] ★
+│   └── Peterson: flag + turn, đạt cả ba yêu cầu        [4 đề, thầy] ★ [TỰ LUẬN 241]
 │       └── Sai trên máy hiện đại do đổi thứ tự lệnh
 │
 ├── 5.5 Hỗ trợ phần cứng
@@ -61,8 +62,8 @@ CHƯƠNG 5: ĐỒNG BỘ TIẾN TRÌNH
 │   └── Đọc mã block–wakeup; khai báo, khởi tạo, hủy khóa *
 │
 ├── 5.7 Semaphore
-│   ├── wait, signal, giá trị, hàng đợi, hai loại       [5 đề, thầy] ★
-│   ├── Ép thứ tự thực thi (khởi tạo 0)                 [1 đề, thầy] ★
+│   ├── wait, signal, giá trị, hàng đợi, hai loại       [6 đề, thầy] ★
+│   ├── Ép thứ tự thực thi (khởi tạo 0)                 [2 đề, thầy] ★ [TỰ LUẬN 232, 242]
 │   ├── Loại trừ tương hỗ (khởi tạo 1), như mutex       [3 đề, thầy] ★
 │   ├── Giữ điều kiện, ví dụ sells ≤ products           [thầy]
 │   └── Sai thứ tự hoặc giá trị đầu → chạy sai, deadlock [1 đề, thầy]
@@ -73,7 +74,7 @@ CHƯƠNG 5: ĐỒNG BỘ TIẾN TRÌNH
 │   └── Urgent queue, mẫu dùng biến done *
 │
 ├── 5.A Liveness
-│   ├── Liveness: tiến trình thực sự tiến triển         [1 đề]
+│   ├── Liveness: tiến trình thực sự tiến triển         [1 đề] [TỰ LUẬN 241]
 │   ├── Starvation: chờ mãi trong khi bên khác vẫn chạy [2 đề, thầy] ★
 │   └── Priority inversion, priority inheritance *
 │
@@ -91,6 +92,15 @@ CHƯƠNG 5: ĐỒNG BỘ TIẾN TRÌNH
     │   └── Tối đa 4 người; chỉ cầm khi đủ hai; bất đối xứng
     └── Lời giải bằng monitor *
 ```
+
+### Các câu tự luận đã ra ở Chương 5
+
+| Mục | Đề hỏi gì | Dạng | Đề và câu |
+|---|---|---|---|
+| 5.4 | Peterson là giải pháp phần cứng hay phần mềm | Đúng/Sai | CK-2425-1 câu 1a |
+| 5.4 | Giải pháp dựa trên ngắt có cần phần cứng không | Đúng/Sai | CK-2324-2 câu 1d |
+| 5.7 | Đặt `wait`, `signal` để ép thứ tự chạy | Điền mã | CK-2324-2 câu 3 (lần 2), CK-2425-2 câu 26 |
+| 5.A | Tên yêu cầu bảo đảm tiến trình thực sự chạy | Thuật ngữ tiếng Anh | CK-2425-1 câu 2a |
 
 **Về Giải pháp 1 (`turn`):** đánh `*` vì chưa thấy đề hay bài ôn của thầy hỏi. Vẫn nên hiểu ý tưởng, vì Peterson dùng lại biến này.
 
@@ -167,29 +177,29 @@ CHƯƠNG 6: DEADLOCK
 │       ├── No preemption: không bị lấy lại cưỡng bức
 │       └── Circular wait: chờ thành vòng
 │
-├── 6.2 Đồ thị cấp phát tài nguyên (RAG)                [5 đề, thầy] ★
+├── 6.2 Đồ thị cấp phát tài nguyên (RAG)                [6 đề, thầy] ★ [TỰ LUẬN 251]
 │   ├── Đỉnh: tiến trình, loại tài nguyên
 │   ├── Cạnh yêu cầu P → R, cạnh cấp phát R → P
 │   ├── Quan hệ giữa chu trình và deadlock
 │   └── Chu kỳ yêu cầu → sử dụng → hoàn trả *
 │
-├── CÁC CÁCH XỬ LÝ: phân biệt ngăn / tránh / phục hồi   [4 đề] ★
+├── CÁC CÁCH XỬ LÝ: phân biệt ngăn / tránh / phục hồi   [4 đề] ★ [TỰ LUẬN 232]
 │   │
 │   ├── 6.3 Ngăn (prevention): phá một trong bốn điều kiện
 │   │   ├── Xin tất cả một lần; xin theo thứ tự tăng    [2 đề]
 │   │   └── Phá mutual exclusion, trả hết rồi mới xin, thu hồi *
 │   │
 │   ├── Tránh (avoidance): không để vào trạng thái unsafe
-│   │   ├── 6.4 Trạng thái safe / unsafe                [4 đề, thầy] ★
+│   │   ├── 6.4 Trạng thái safe / unsafe                [4 đề, thầy] ★ [TỰ LUẬN 241]
 │   │   ├── Chọn giải thuật theo số thực thể            [1 đề]
 │   │   │   ├── Một thực thể: giải thuật RAG
 │   │   │   ├── Nhiều thực thể: Banker
 │   │   │   └── Cách vẽ cạnh khai báo (claim edge) *
 │   │   ├── 6.5 Banker: tìm chuỗi an toàn               [5 đề, thầy] ★
-│   │   └── 6.6 Banker: xét một yêu cầu cấp phát        [2 đề, thầy] ★
+│   │   └── 6.6 Banker: xét một yêu cầu cấp phát        [3 đề, thầy] ★ [TỰ LUẬN 231, 251]
 │   │
 │   ├── 6.7 Phát hiện (detection)
-│   │   ├── Một thực thể: wait-for graph                [4 đề, thầy] ★
+│   │   ├── Một thực thể: wait-for graph                [4 đề, thầy] ★ [TỰ LUẬN 232]
 │   │   └── Nhiều thực thể: Available, Allocation, Request [2 đề, thầy] ★
 │   │
 │   ├── 6.8 Phục hồi (recovery)
@@ -199,6 +209,18 @@ CHƯƠNG 6: DEADLOCK
 │   │
 │   └── Bỏ qua deadlock *
 ```
+
+### Các câu tự luận đã ra ở Chương 6
+
+| Mục | Đề hỏi gì | Dạng | Đề và câu |
+|---|---|---|---|
+| 6.2 | Tên đồ thị mô hình hóa việc dùng tài nguyên | Thuật ngữ tiếng Anh | CK-2526-1 câu 1a |
+| 6.3–6.4 | Phân biệt ngăn và tránh deadlock | Đúng/Sai | CK-2324-2 câu 1b |
+| 6.4 | Unsafe có chắc chắn là deadlock không | Đúng/Sai | CK-2425-1 câu 1b |
+| 6.6 | Có cấp phát theo yêu cầu không, vì sao | Bài tính | CK-2324-1 câu 1, CK-2324-1B câu 1, CK-2526-1 câu 2 |
+| 6.7 | Tên đồ thị dùng để phát hiện deadlock | Thuật ngữ tiếng Anh | CK-2324-2 câu 2b |
+
+Bài tính 6.6 có thể phải tìm chuỗi an toàn, nên cần luyện cả 6.5.
 
 ### Chu trình có nghĩa là deadlock không?
 
@@ -257,5 +279,5 @@ Sau mỗi bước chọn được `Pi`: `Work = Work + Allocation[i]`.
 ## Nguồn
 
 - W06, W07 cho Chương 5; W08 cho Chương 6. Slide cụ thể của từng mục nằm trong bài chi tiết.
-- Số đề đếm từ [chỉ mục câu theo chương](<../Cuối Kỳ/Đề thi/theo-chuong/README.md>) và 5 PDF đề. Mỗi đề tính một lần cho mỗi ý, dù có nhiều câu.
+- Số đề đếm từ [chỉ mục câu theo chương](<../Cuối Kỳ/Đề thi/theo-chuong/README.md>), 5 PDF đề và phần tự luận của HK2 2024–2025, HK1 2025–2026. Mỗi đề tính một lần cho mỗi ý, dù có nhiều câu. Hai bản của cùng một đề (HK1 và HK2 2023–2024, HK1 2024–2025) tính là một đề.
 - Phần giải thích critical region là bổ sung ngoài slide.
