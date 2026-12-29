@@ -12,6 +12,10 @@ Bỏ đề PDF, ảnh đề và đáp án đi kèm nếu có vào thư mục nà
 | [W09](<../Lý thuyết/pdf/W09.md>) | Slide 67–71 | Chọn vùng cấp phát, số bit địa chỉ, EAT và bảng trang nhiều cấp. |
 | [W10](<../Lý thuyết/pdf/W10.md>) | Slide 49 | Đếm lỗi trang theo LRU, FIFO và OPT. |
 
+## Tự luận ôn tập thầy gửi
+
+[TL-W06-10](tu-luan-on-tap-W06-10.md): 25 câu tự luận W06–W10 có gợi ý giải, tra theo câu, trang và mục LMS. Đây là bài ôn, không tính vào tỷ trọng 5 đề thi.
+
 ## PDF đề đã có
 
 Mã dưới đây dùng để tra tệp và dẫn trang/câu khi luyện. Danh mục lấy từ tên tệp.

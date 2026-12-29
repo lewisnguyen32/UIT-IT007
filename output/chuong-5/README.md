@@ -10,8 +10,8 @@ Nguồn [W06, 67 slide](<../../Cuối Kỳ/Lý thuyết/pdf/W06.md>) và [W07, 7
 |---|---|---|
 | 5.1 | [Race Condition](5.01-race-condition.md) | W06 slide 4–16 |
 | 5.2–5.3 | [Vấn đề vùng tranh chấp](5.02-5.03-vung-tranh-chap.md) | W06 slide 17–28 |
-| 5.4 | [Giải pháp phần mềm 1 và Peterson](5.04-giai-phap-phan-mem.md) | W06 slide 31–36, 41–51 |
-| 5.5 | [Các giải pháp phần cứng — Giới thiệu memory barrier](5.05-giai-phap-phan-cung.md) | W06 slide 52–55 |
+| 5.4 | [Giải pháp phần mềm 1, 2 và Peterson](5.04-giai-phap-phan-mem.md) | W06 slide 31–51, ghi chú cấm ngắt 29–30 |
+| 5.5 | [Các giải pháp phần cứng — Memory barrier, `test_and_set`, `compare_and_swap`](5.05-giai-phap-phan-cung.md) | W06 slide 52–56 |
 
 ## Phần 02 — Các công cụ đồng bộ từ hệ điều hành
 
