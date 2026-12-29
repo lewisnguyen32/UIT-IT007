@@ -11,6 +11,8 @@ Phạm vi thi **Ch5–8**. Mở README từng chương để chọn đúng mục
 
 **Toàn cảnh có đánh dấu trọng tâm:** [Chương 5 và 6](TOAN_CANH_CHUONG_5_6.md) · [Chương 7 và 8](TOAN_CANH_CHUONG_7_8.md).
 
+**Các dạng tự luận đã ra và cách làm:** [TuLuan.md](TuLuan.md).
+
 [Chương 9 — Hệ điều hành Linux và Windows](chuong-9/README.md) có mục lục LMS và nằm ngoài phạm vi thi.
 
 [Nguồn và phạm vi](../memory/nguon-va-pham-vi.md) ghi tên tệp gốc và vị trí bản trích. [Chỉ mục bài tập và đề](<../Cuối Kỳ/Đề thi/README.md>) dẫn đến các slide bài tập và PDF. [Mốc ôn](../memory.md) ghi điểm dừng và câu đang chờ. [Mục lục Ch1–4](../.GK-Backup/output/THU_TU_HOC_HDH.md) dùng để tra kiến thức nền.
