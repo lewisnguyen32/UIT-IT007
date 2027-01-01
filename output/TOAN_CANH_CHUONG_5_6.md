@@ -59,6 +59,7 @@ CHƯƠNG 5: ĐỒNG BỘ TIẾN TRÌNH
 ├── 5.6 Mutex lock
 │   ├── acquire → CS → release, phải đơn nguyên         [1 đề, thầy]
 │   ├── Hai kiểu chờ: busy waiting / block–wakeup       [2 đề]
+│   ├── 5.6.1 Spinlock trên hệ đơn và đa bộ xử lý        [1 đề] [TỰ LUẬN 251]
 │   └── Đọc mã block–wakeup; khai báo, khởi tạo, hủy khóa *
 │
 ├── 5.7 Semaphore
@@ -99,6 +100,7 @@ CHƯƠNG 5: ĐỒNG BỘ TIẾN TRÌNH
 |---|---|---|---|
 | 5.4 | Peterson là giải pháp phần cứng hay phần mềm | Đúng/Sai | CK-2425-1 câu 1a |
 | 5.4 | Giải pháp dựa trên ngắt có cần phần cứng không | Đúng/Sai | CK-2324-2 câu 1d |
+| 5.6.1 | Vì sao spinlock kém phù hợp trên hệ đơn bộ xử lý và thường dùng trên hệ nhiều bộ xử lý | Giải thích ngắn (1 điểm) | [CK-2526-1 câu 3](<../Cuối Kỳ/Đề thi/cache/CK-2526-1.md#tự-luận-câu-3>) |
 | 5.7 | Đặt `wait`, `signal` để ép thứ tự chạy | Điền mã | CK-2324-2 câu 3 (lần 2), CK-2425-2 câu 26 |
 | 5.A | Tên yêu cầu bảo đảm tiến trình thực sự chạy | Thuật ngữ tiếng Anh | CK-2425-1 câu 2a |
 

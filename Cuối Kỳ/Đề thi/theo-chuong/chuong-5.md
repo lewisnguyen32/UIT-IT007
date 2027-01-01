@@ -84,8 +84,9 @@ Tỷ trọng tính riêng trong từng phần của chương. Câu giao nhiều 
 
 ## Câu từ đề chưa đủ · chưa tính vào tỷ trọng
 
-CK-2425-2 (HK2 2024–2025) mới có câu 26–28, chép từ ảnh.
+CK-2425-2 (HK2 2024–2025) có câu 26–28. CK-2526-1 (HK1 2025–2026) có câu 1–3 tự luận. Cả hai bản đều chép từ ảnh.
 
 | Mã đề | Câu | Bản chép | Mục hoặc chủ đề | Lưu ý |
 |---|---|---|---|---|
 | CK-2425-2 | 26 | [Câu 26](../cache/CK-2425-2.md#câu-26) | 5.7.3 · Dùng semaphore để ép thứ tự thực thi hai tiến trình | Điền bốn chỗ trống. Đề không nêu giá trị khởi tạo của S. |
+| CK-2526-1 | 3 | [Tự luận câu 3](../cache/CK-2526-1.md#tự-luận-câu-3) | 5.6 · Mutex Locks, spinlock trên hệ thống đơn bộ xử lý và nhiều bộ xử lý | Giải thích ngắn (1 điểm). W06 slide 60. |

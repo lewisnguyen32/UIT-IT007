@@ -10,7 +10,7 @@ Tổng hợp từ phần tự luận của 7 đề cuối kỳ 2022–2026, ph�
 |---|---|---|
 | 1. Đúng/Sai | Chỉ ghi Đúng hoặc Sai, không giải thích | 232, 241 |
 | 2. Thuật ngữ tiếng Anh | Trả lời tối đa 2 từ | 232, 241, 251 |
-| 3. Giải thích ngắn | Nêu khái niệm, lý do hoặc so sánh | 221, 231, 232, 241 |
+| 3. Giải thích ngắn | Nêu khái niệm, lý do hoặc so sánh | 221, 231, 232, 241, 251 |
 | 4. Bài tính | Kẻ bảng hoặc tính ra số | 221, 222, 231, 241, 242, 251 |
 | 5. Điền semaphore | Đặt `wait`, `signal` vào chỗ trống | 232, 242 |
 
@@ -55,6 +55,7 @@ Tổng hợp từ phần tự luận của 7 đề cuối kỳ 2022–2026, ph�
 
 | Mục | Đề hỏi gì | Đề |
 |---|---|---|
+| [5.6](chuong-5/5.06-mutex-locks.md) | Vì sao spinlock kém phù hợp với hệ thống đơn bộ xử lý và thường dùng trên hệ thống nhiều bộ xử lý | [251 câu 3](<../Cuối Kỳ/Đề thi/cache/CK-2526-1.md#tự-luận-câu-3>) |
 | [7.3](chuong-7/7.3-chuyen-doi-dia-chi-nho.md) | So sánh dynamic linking và dynamic loading theo thời điểm và hỗ trợ của HĐH | [232 câu 3, lần 1](<../Cuối Kỳ/Đề thi/cache/CK-2324-2.md#trang-4>) |
 | [7.3](chuong-7/7.3-chuyen-doi-dia-chi-nho.md) | Dynamic linking là gì, vì sao tiết kiệm bộ nhớ và đĩa | [232B câu 3](<../Cuối Kỳ/Đề thi/cache/CK-2324-2B.md#câu-3>) |
 | [7.4](chuong-7/7.4-mo-hinh-quan-ly-bo-nho.md) | Kết khối dùng để làm gì | [241 câu 3](<../Cuối Kỳ/Đề thi/cache/CK-2425-1.md#trang-4>) |
