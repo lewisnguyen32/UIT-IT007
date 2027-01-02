@@ -1,0 +1,159 @@
+BEGIN:VCALENDAR
+PRODID:-//Study Calendar//HDH Final Review//VI
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Ôn cuối kỳ Hệ điều hành
+X-WR-TIMEZONE:Asia/Ho_Chi_Minh
+BEGIN:VTIMEZONE
+TZID:Asia/Ho_Chi_Minh
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:+0700
+TZOFFSETTO:+0700
+TZNAME:ICT
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:hdh-20261218-01@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261218T173000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261218T203000
+SUMMARY:[HĐH] Học Ch5 — Monitors và đồng bộ kinh điển
+DESCRIPTION:LMS 5.8\, 5.A (Liveness)\, 5.9–5.11. Monitors\, Liveness\, Bo
+ unded Buffer\, Readers–Writers\, Dining Philosophers. Nguồn W07 slide 
+ 33–70.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261218-02@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261218T204500
+DTEND;TZID=Asia/Ho_Chi_Minh:20261218T234500
+SUMMARY:[HĐH] Học Ch6 — Mô hình hóa\, ngăn và tránh deadlock
+DESCRIPTION:LMS 6.1–6.4. Điều kiện deadlock\, Resource-Allocation Gr
+ aph\, prevention\, avoidance và safe state. Nguồn W08 slide 4–39.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261219-03@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261219T173000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261219T203000
+SUMMARY:[HĐH] Học Ch6 — Banker\, Detection và Recovery
+DESCRIPTION:LMS 6.5–6.8. Banker’s Algorithm\, Resource-Request Algorith
+ m\, phát hiện và phục hồi deadlock. Nguồn W08 slide 40–62.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261219-04@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261219T204500
+DTEND;TZID=Asia/Ho_Chi_Minh:20261219T234500
+SUMMARY:[HĐH] Học Ch7 — Địa chỉ và quản lý bộ nhớ
+DESCRIPTION:LMS 7.1–7.4. Khái niệm cơ sở\, các kiểu địa chỉ
+ \, chuyển đổi địa chỉ\, mô hình quản lý bộ nhớ\, fragme
+ ntation và placement. Nguồn W09 slide 5–39.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261220-05@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261220T173000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261220T203000
+SUMMARY:[HĐH] Học Ch7 — Paging\, Page Table\, TLB và Swapping
+DESCRIPTION:LMS 7.5–7.6. Cơ chế phân trang\, đổi địa chỉ\, c
+ ấu trúc bảng trang\, TLB\, EAT và swapping. Nguồn W09 slide 40–6
+ 5.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261220-06@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261220T204500
+DTEND;TZID=Asia/Ho_Chi_Minh:20261220T224500
+SUMMARY:[HĐH] Ôn tập Ch5 — Đồng bộ tiến trình
+DESCRIPTION:LMS 5.1–5.11 và Liveness. Nhớ thuật ngữ hai chiều\, 
+ ôn critical section\, tiến triển và chờ có giới hạn\, mutex\,
+  semaphore\, monitor và các bài toán kinh điển. Luyện câu ngắn
+  từ W06–W07.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261221-07@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261221T173000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261221T193000
+SUMMARY:[HĐH] Học Ch8 — Virtual Memory và Demand Paging
+DESCRIPTION:LMS 8.1–8.2. Bộ nhớ ảo\, demand paging\, page fault và
+  hiệu năng. Nguồn W10 slide 5–20.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261221-08@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261221T194500
+DTEND;TZID=Asia/Ho_Chi_Minh:20261221T224500
+SUMMARY:[HĐH] Học Ch8 — Page Replacement\, Frames và Thrashing
+DESCRIPTION:LMS 8.3–8.5. FIFO\, OPT\, LRU\, cấp phát frame\, thrashing
+  và working set. Nguồn W10 slide 21–47.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261222-09@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261222T173000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261222T200000
+SUMMARY:[HĐH] Ôn tập Ch6 — Deadlock và Banker
+DESCRIPTION:LMS 6.1–6.8. Ôn thuật ngữ\, phân biệt prevention\, av
+ oidance\, detection\, recovery. Luyện đồ thị cấp phát và bài t
+ ập Banker. Nguồn W08 slide 24\, 64–66.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261222-10@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261222T201500
+DTEND;TZID=Asia/Ho_Chi_Minh:20261222T224500
+SUMMARY:[HĐH] Ôn tập Ch7 — Quản lý bộ nhớ và Paging
+DESCRIPTION:LMS 7.1–7.6. Ôn địa chỉ\, fragmentation\, placement\, p
+ aging\, TLB và EAT. Luyện bài tập chọn lọc W09 slide 67–71.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261223-11@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261223T173000
+DTEND;TZID=Asia/Ho_Chi_Minh:20261223T193000
+SUMMARY:[HĐH] Ôn tập Ch8 — Bộ nhớ ảo và thay thế trang
+DESCRIPTION:LMS 8.1–8.5. Ôn page fault\, thay thế trang\, cấp phát 
+ frame và thrashing. Luyện đếm lỗi trang theo FIFO\, OPT\, LRU ở 
+ W10 slide 49.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+UID:hdh-20261223-12@study-calendar.local
+DTSTAMP:20261218T065432Z
+DTSTART;TZID=Asia/Ho_Chi_Minh:20261223T194500
+DTEND;TZID=Asia/Ho_Chi_Minh:20261223T214500
+SUMMARY:[HĐH] Ôn tổng hợp Ch5–8 — Lý thuyết và bài tập ch
+ ọn lọc
+DESCRIPTION:Luyện nhận diện thuật ngữ tiếng Anh\, tự luận n
+ gắn và trắc nghiệm theo phạm vi cuối kỳ. Kiểm tra lại câ
+ u sai đã ghi\, các khái niệm dễ nhầm và dạng bài tính Banke
+ r\, paging\, page replacement.
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
